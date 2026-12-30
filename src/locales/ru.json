@@ -1,0 +1,1467 @@
+{
+  "meta": {
+    "name": "Russian",
+    "nativeName": "Русский",
+    "bcp47": "ru-RU",
+    "title": "Wi-Fly — Wi-Fi анализатор"
+  },
+  "common": {
+    "yes": "да",
+    "no": "нет",
+    "networksWord": {
+      "one": "сеть",
+      "few": "сети",
+      "many": "сетей",
+      "other": "сети"
+    },
+    "hiddenNetwork": "Скрытая сеть",
+    "signalQualityAria": "Качество сигнала {quality}%",
+    "copied": "Скопировано",
+    "copyFailed": "Не удалось скопировать в буфер обмена",
+    "units": {
+      "dbm": "дБм",
+      "percent": "%"
+    }
+  },
+  "format": {
+    "band": "{band} ГГц",
+    "rssi": "{rssi} дБм",
+    "rateMbps": "{value} Мбит/с",
+    "rateGbps": "{value} Гбит/с",
+    "width": "{width} МГц",
+    "segment": "{width} МГц @ {center} МГц",
+    "bytesMore": " … (+{count} байт)",
+    "clockFallback": "--:--:--",
+    "mhz": "{value} МГц",
+    "percent": "{value}%"
+  },
+  "quality": {
+    "excellent": "Отличный",
+    "good": "Хороший",
+    "fair": "Средний",
+    "weak": "Слабый",
+    "veryWeak": "Очень слабый"
+  },
+  "security": {
+    "group": {
+      "open": "Открытая",
+      "wep": "WEP",
+      "wpa": "WPA",
+      "wpa-wpa2": "WPA/WPA2",
+      "wpa2": "WPA2",
+      "wpa2-wpa3": "WPA2/WPA3",
+      "wpa3": "WPA3",
+      "owe": "OWE",
+      "wpa3-ent-192": "WPA3 192-бит"
+    },
+    "short": {
+      "open": "Открытая",
+      "wep": "WEP",
+      "wpa": "WPA",
+      "wpa-wpa2": "WPA/WPA2",
+      "wpa2": "WPA2",
+      "wpa2-wpa3": "WPA2/WPA3",
+      "wpa3": "WPA3",
+      "owe": "OWE",
+      "wpa3-ent-192": "WPA3-192"
+    }
+  },
+  "titlebar": {
+    "brandSub": "Анализатор Wi-Fi",
+    "window": {
+      "minimize": "Свернуть",
+      "maximize": "Развернуть",
+      "restore": "Восстановить",
+      "close": "Закрыть"
+    },
+    "openAbout": "О программе Wi-Fly"
+  },
+  "tabs": {
+    "scanner": "Сканер",
+    "connection": "Текущее подключение",
+    "connectionShort": "Подключение",
+    "stats": "Статистика Wi-Fi",
+    "statsShort": "Статистика",
+    "navAria": "Разделы Wi-Fly",
+    "expand": "Развернуть навигацию",
+    "collapse": "Свернуть навигацию",
+    "expandShort": "Развернуть",
+    "collapseShort": "Свернуть",
+    "settings": "Настройки"
+  },
+  "statusbar": {
+    "aria": "Статус сканирования",
+    "networksFound": "Найдено сетей:",
+    "active": "Активных:",
+    "displayed": "Показано:",
+    "mode": {
+      "scanError": "ошибка сканирования",
+      "snapshot": "снимок эфира от {time}",
+      "paused": "пауза · автосканирование остановлено",
+      "scanning": "сканирование…",
+      "autoRefresh": "автообновление каждые {sec} с"
+    },
+    "searchingAdapter": "поиск адаптера…",
+    "adapterNotFound": "адаптер не найден",
+    "database": {
+      "oui": "Загрузка базы OUI...",
+      "regdb": "Загрузка базы RegDB...",
+      "mb": "{value} МБ",
+      "progressAria": "Прогресс загрузки баз"
+    }
+  },
+  "data": {
+    "backend": {
+      "no": "Нет",
+      "supported": "Поддерживается",
+      "required": "Обязательно",
+      "connected": "Подключён",
+      "disconnected": "Отключён",
+      "notReady": "Не готов",
+      "adHoc": "Ad-hoc сеть",
+      "disconnecting": "Отключение",
+      "connecting": "Подключение",
+      "searching": "Поиск сети",
+      "authenticating": "Авторизация",
+      "unknown": "Неизвестно",
+      "infrastructure": "Инфраструктура",
+      "wifiAdapter": "Wi-Fi адаптер"
+    },
+    "securityLabels": {
+      "open": "Открытая сеть (без шифрования)",
+      "wep": "WEP (устаревшее шифрование)",
+      "wpaPersonal": "WPA-Personal (TKIP)",
+      "wpaEnterprise": "WPA-Enterprise (802.1X)",
+      "wpa2WpaCompat": "WPA2 + WPA (режим совместимости)",
+      "wpa3Wpa2Transition": "WPA3-Personal (SAE) + WPA2 (переходный режим)",
+      "wpa3EntWpa2Transition": "WPA3-Enterprise + WPA2 (переходный режим)",
+      "wpa2PersonalEnterprise": "WPA2-Personal (PSK) + WPA2-Enterprise (802.1X)",
+      "wpa2Personal": "WPA2-Personal (PSK / SHA256)",
+      "wpa2Enterprise": "WPA2-Enterprise (802.1X)",
+      "rsnWpa2": "RSN (WPA2)",
+      "wpa3Personal": "WPA3-Personal (SAE)",
+      "enhancedOpen": "Enhanced Open (OWE)",
+      "wpa3Enterprise": "WPA3-Enterprise (802.1X-SHA256/384)",
+      "wpa3Ent192": "WPA3-Enterprise 192-bit (GCMP-256)"
+    }
+  },
+  "filters": {
+    "gen": {
+      "wifi7": {
+        "label": "Wi-Fi 7 (be)",
+        "hint": "802.11be / EHT"
+      },
+      "wifi6": {
+        "label": "Wi-Fi 6E / 6 (ax)",
+        "hint": "802.11ax / HE"
+      },
+      "wifi5": {
+        "label": "Wi-Fi 5 (ac)",
+        "hint": "802.11ac / VHT"
+      },
+      "wifi4": {
+        "label": "Wi-Fi 4 (n)",
+        "hint": "802.11n / HT"
+      },
+      "g": {
+        "label": "802.11g (ERP)",
+        "hint": "ERP · 2.4 ГГц"
+      },
+      "b": {
+        "label": "802.11b (DSSS)",
+        "hint": "DSSS · 2.4 ГГц"
+      },
+      "a": {
+        "label": "802.11a (OFDM)",
+        "hint": "OFDM · 5 ГГц"
+      }
+    },
+    "security": {
+      "wpa3": {
+        "label": "WPA3",
+        "hint": "WPA3, WPA2/WPA3, OWE, 192-bit"
+      },
+      "wpa2": {
+        "label": "WPA2",
+        "hint": "WPA2 (CCMP) и переходные режимы"
+      },
+      "wpa": {
+        "label": "WPA",
+        "hint": "WPA (TKIP)"
+      },
+      "wep": {
+        "label": "WEP",
+        "hint": "Устаревшее шифрование WEP"
+      },
+      "open": {
+        "label": "Открытая",
+        "hint": "Открытые сети без шифрования"
+      }
+    }
+  },
+  "sort": {
+    "signal": {
+      "label": "Сигнал (dBm)",
+      "hint": "Уровень RSSI"
+    },
+    "quality": {
+      "label": "Качество (%)",
+      "hint": "Процент качества сигнала"
+    },
+    "generation": {
+      "label": "Поколение",
+      "hint": "Wi-Fi 7 → Legacy"
+    },
+    "security": {
+      "label": "Защита",
+      "hint": "WPA3 → Open"
+    },
+    "band": {
+      "label": "Диапазон",
+      "hint": "2.4 / 5 / 6 ГГц"
+    },
+    "width": {
+      "label": "Ширина канала",
+      "hint": "20 → 320 МГц"
+    },
+    "channel": {
+      "label": "Канал",
+      "hint": "Диапазон, затем номер канала"
+    },
+    "rate": {
+      "label": "Скорость",
+      "hint": "Макс. скорость PHY"
+    },
+    "beacons": {
+      "label": "Beacon",
+      "hint": "Кадры beacon (в Windows — обнаружения при сканировании)"
+    },
+    "stations": {
+      "label": "#Data (STA)",
+      "hint": "Число клиентов из QBSS Load"
+    },
+    "vendor": {
+      "label": "Производитель",
+      "hint": "OUI вендора"
+    },
+    "ssid": {
+      "label": "Имя сети",
+      "hint": "SSID"
+    },
+    "bssid": {
+      "label": "BSSID",
+      "hint": "MAC-адрес точки"
+    },
+    "channelSearch": "канал {channel}",
+    "achievable": {
+      "label": "Достижимая скорость",
+      "hint": "Оценка по SNR"
+    },
+    "type": {
+      "label": "Тип",
+      "hint": "Тип BSS"
+    },
+    "mode": {
+      "label": "Режим",
+      "hint": "Поколение Wi-Fi / стандарт / PHY"
+    },
+    "freq": {
+      "label": "Частота",
+      "hint": "Частота, МГц"
+    },
+    "streams": {
+      "label": "Потоки",
+      "hint": "Пространственные потоки (MIMO)"
+    },
+    "utilization": {
+      "label": "Загрузка",
+      "hint": "Загрузка канала из QBSS Load"
+    },
+    "comment": {
+      "label": "Комментарий",
+      "hint": "Локальная заметка на этом компьютере"
+    },
+    "encryption": {
+      "label": "Шифрование",
+      "hint": "Наборы шифров"
+    },
+    "auth": {
+      "label": "Аутентификация",
+      "hint": "Наборы AKM"
+    },
+    "wpsSupport": {
+      "label": "Поддержка WPS",
+      "hint": "Поддержка Wi-Fi Protected Setup"
+    },
+    "wps": {
+      "label": "WPS",
+      "hint": "Версия WPS"
+    },
+    "deviceName": {
+      "label": "Имя устройства",
+      "hint": "Имя устройства из WPS"
+    },
+    "deviceModelName": {
+      "label": "Модель устройства",
+      "hint": "Название модели из WPS"
+    },
+    "deviceModelNumber": {
+      "label": "Номер модели",
+      "hint": "Номер модели устройства из WPS"
+    },
+    "deviceManufacturer": {
+      "label": "Производитель устройства",
+      "hint": "Производитель из WPS"
+    },
+    "country": {
+      "label": "Страна",
+      "hint": "Код страны из Country IE"
+    },
+    "minRate": {
+      "label": "Мин. скорость",
+      "hint": "Минимальная базовая скорость"
+    },
+    "supportedRates": {
+      "label": "Поддерживаемые скорости",
+      "hint": "Базовые скорости / набор MCS"
+    },
+    "firstSeen": {
+      "label": "Впервые замечена",
+      "hint": "Время первого обнаружения сети"
+    },
+    "lastSeen": {
+      "label": "Последний раз",
+      "hint": "Время последнего обнаружения сети"
+    }
+  },
+  "errors": {
+    "snapshot": {
+      "notObject": "Файл не содержит JSON-объект снимка",
+      "notWifly": "Это не файл снимка эфира Wi-Fly (нет полей app: \"wifly\" и networks)",
+      "noNetworks": "В снимке нет ни одной корректной сети"
+    },
+    "adapterNotSelected": "Wi-Fi адаптер не выбран",
+    "backend": {
+      "wlanError": "{action} (код Windows {code}).{hint}",
+      "actions": {
+        "wlanConnect": "Не удалось подключиться к службе WLAN AutoConfig",
+        "adapters": "Не удалось получить список Wi-Fi адаптеров",
+        "bssList": "Не удалось получить список BSS сетей",
+        "scan": "Не удалось запустить сканирование Wi-Fi",
+        "connection": "Не удалось получить данные текущего подключения",
+        "disconnect": "Не удалось отключить Wi-Fi"
+      },
+      "hints": {
+        "code5": " Доступ запрещён: Windows блокирует сканирование без разрешения на геолокацию. Включите службу геолокации и разрешите доступ для классических приложений (Параметры → Конфиденциальность и защита → Геолокация).",
+        "code50": " Операция не поддерживается драйвером адаптера.",
+        "code87": " Некорректный параметр запроса.",
+        "code1168": " Элемент не найден (адаптер мог быть отключён).",
+        "code1062": " Служба WLAN AutoConfig остановлена — запустите её.",
+        "code31_1167": " Устройство или служба недоступны."
+      },
+      "invalidAdapter": "Некорректный идентификатор адаптера: {value}",
+      "adapterGone": "Выбранный Wi-Fi адаптер больше не найден",
+      "incompleteConnection": "Драйвер вернул неполные данные текущего подключения",
+      "openFlyout": "Не удалось открыть список сетей Windows: {error}",
+      "openLocation": "Не удалось открыть параметры геолокации: {error}",
+      "thread": "Внутренняя ошибка потока: {error}",
+      "appDataDir": "Не удалось получить каталог данных приложения: {error}",
+      "prepareLocales": "Не удалось подготовить папку переводов: {error}",
+      "readLocales": "Не удалось прочитать папку переводов: {error}",
+      "openLocales": "Не удалось открыть папку переводов: {error}"
+    }
+  },
+  "warnings": {
+    "noLocation": "Windows не разрешил новый поиск сетей (код 5 — нет доступа к геолокации); показаны последние доступные данные.",
+    "scanCode": "Адаптер вернул предупреждение сканирования (код {code}); показаны последние доступные данные.",
+    "scanFailed": "Адаптер сообщил о сбое сканирования; показаны последние доступные данные."
+  },
+  "report": {
+    "filters": {
+      "snapshot": "Снимок Wi-Fly (JSON)",
+      "csv": "Таблица CSV"
+    },
+    "dialogs": {
+      "saveCsvTitle": "Экспорт сетей в CSV",
+      "saveSnapshotTitle": "Сохранить снимок эфира",
+      "openSnapshotTitle": "Открыть снимок эфира"
+    },
+    "csv": {
+      "ssid": "SSID",
+      "bssid": "BSSID",
+      "vendor": "Производитель",
+      "rssi": "RSSI (dBm)",
+      "quality": "Качество (%)",
+      "band": "Диапазон (ГГц)",
+      "channel": "Канал",
+      "frequency": "Частота (МГц)",
+      "centerFrequency": "Центр. частота (МГц)",
+      "width": "Ширина (МГц)",
+      "segments": "Сегменты",
+      "standard": "Стандарт",
+      "generation": "Поколение",
+      "phy": "PHY",
+      "security": "Защита",
+      "pmf": "PMF",
+      "enterprise": "Enterprise",
+      "akmSuites": "Наборы AKM",
+      "cipherSuites": "Наборы шифров",
+      "maxRate": "Макс. скорость (Мбит/с)",
+      "rates": "Скорости (Мбит/с)",
+      "beaconInterval": "Интервал beacon (мс)",
+      "clients": "Клиенты (#Data)",
+      "channelUtilization": "Загрузка канала (%)",
+      "availableCapacity": "Доступная ёмкость",
+      "country": "Страна",
+      "inRegDomain": "В рег. домене",
+      "bssType": "Тип BSS",
+      "features": "Возможности",
+      "firstSeen": "Впервые замечена",
+      "lastSeen": "Последний раз",
+      "seenCount": "Сканов с сетью",
+      "ieCount": "Кол-во IE"
+    },
+    "network": {
+      "title": "Wi-Fly — карточка сети",
+      "ssid": "SSID",
+      "bssid": "BSSID",
+      "vendor": "Производитель",
+      "state": "Состояние",
+      "stateConnected": "текущее подключение",
+      "stateDisconnected": "не подключено",
+      "snapshot": "Снимок",
+      "updatedManually": "Обновлён вручную",
+      "signalSection": "— Сигнал —",
+      "rssi": "RSSI",
+      "quality": "Качество",
+      "rssiHistory": "RSSI за сессию",
+      "rssiHistoryValue": "мин {min}, макс {max}, среднее {avg} дБм",
+      "historySamples": "Замеров в истории",
+      "channelBand": "Канал / диапазон",
+      "frequency": "Частота",
+      "frequencyValue": "{mhz} МГц",
+      "centerFrequency": "Центр. частота",
+      "width": "Ширина",
+      "channelLoad": "Загрузка канала",
+      "clients": "Клиентов (#Data)",
+      "availableCapacity": "Доступная ёмкость",
+      "radioSection": "— Радио —",
+      "standard": "Стандарт",
+      "bssType": "BSS тип",
+      "country": "Страна",
+      "inRegDomain": "в рег. домене",
+      "beaconInterval": "Beacon interval",
+      "beaconValue": "{tu} TU / {ms} мс",
+      "maxRate": "Макс. скорость",
+      "phyRates": "Скорости PHY",
+      "securitySection": "— Безопасность —",
+      "security": "Защита",
+      "pmf": "PMF",
+      "enterprise": "Enterprise",
+      "akm": "AKM",
+      "ciphers": "Шифры",
+      "capabilitiesSection": "— Возможности —",
+      "features": "Features",
+      "capabilities": "Capabilities",
+      "firstSeen": "Впервые замечена",
+      "lastSeen": "Последний раз",
+      "scansWith": "Сканов с сетью",
+      "ieSection": "— Information Elements: {count} ({bytes} байт) —",
+      "noData": "  нет данных",
+      "ieLine": "{index}. [{id}] {name} · {length} байт",
+      "neighborsSection": "— Соседи по каналу —",
+      "noNeighbors": "  других сетей на этом канале нет"
+    }
+  },
+  "toolbar": {
+    "controlsAria": "Панель управления сканированием",
+    "panelsAria": "Панели и настройки",
+    "railExpandTitle": "Развернуть навигацию (180 px)",
+    "railCollapseTitle": "Свернуть навигацию (48 px)",
+    "filtersExpand": "Развернуть панель фильтров",
+    "filtersCollapse": "Свернуть панель фильтров",
+    "start": "Старт",
+    "pause": "Пауза",
+    "pauseTitleStart": "Запустить автосканирование",
+    "pauseTitlePause": "Приостановить автосканирование (текущий список фиксируется)",
+    "refresh": "Обновить",
+    "refreshTitle": "Обновить список сетей (F5)",
+    "clear": "Очистить",
+    "clearTitle": "Очистить неактивные сети (не встречавшиеся в последнем сканировании)",
+    "snapshot": "Снимок",
+    "snapshotSaveTitle": "Сохранить снимок эфира в JSON",
+    "open": "Открыть",
+    "openTitle": "Открыть снимок эфира из JSON",
+    "exportCsvTitle": "Экспорт отображаемых сетей в CSV",
+    "searchPlaceholder": "Поиск: SSID, BSSID, вендор…",
+    "searchAria": "Поиск сетей",
+    "searchClearAria": "Очистить поиск",
+    "searchClearTitle": "Очистить поиск",
+    "reducedMotionAria": "Режим без анимаций",
+    "reducedMotionOff": "Режим без анимаций: выключить",
+    "reducedMotionOn": "Режим без анимаций: включён",
+    "themeToggleAria": "Переключить тему",
+    "themeLightTitle": "Светлая тема",
+    "themeDarkTitle": "Тёмная тема",
+    "adapterPicker": {
+      "aria": "Выбор Wi-Fi адаптера",
+      "menuAria": "Wi-Fi адаптеры",
+      "heading": "Wi-Fi адаптеры",
+      "searching": "Поиск адаптеров…",
+      "noneSelected": "Адаптер не выбран",
+      "meta": "{state} · до {generation}",
+      "polling": "Опрос адаптеров…",
+      "notFound": "Адаптеры не найдены",
+      "refreshing": "Обновление…",
+      "refresh": "Обновить список адаптеров"
+    },
+    "startLiveTitle": "Выйти из режима снимка и запустить живое сканирование",
+    "refreshSnapshotTitle": "Выйти из режима снимка и просканировать живой эфир (F5)",
+    "nativeApi": "Нативный Wi-Fi API",
+    "csv": "CSV",
+    "searchToggleTitle": "Поиск сетей"
+  },
+  "scanner": {
+    "graphsTab": "Графики каналов",
+    "detailsTab": "Детали сети",
+    "iesTab": "Расширенные детали",
+    "filtersExpand": "Развернуть панель фильтров",
+    "filtersExpandActive": "Развернуть панель фильтров · активно: {count}",
+    "filters": "Фильтры",
+    "activeFiltersTitle": "Активных фильтров: {count}",
+    "listAria": "Список сетей",
+    "networksTitle": "Сети",
+    "offlineBadgeTitle": "Не встречались в последнем сканировании: остаются в списке, но скрыты с графика спектра",
+    "offlineWord": "Offline",
+    "hintTap": "Тап — свойства и выбор для графиков",
+    "hintDesktop": "Клик — выбрать · двойной клик — свойства · ПКМ — меню · Enter / Space",
+    "bottomAria": "Графики и детали",
+    "bottomTabsAria": "Нижняя панель",
+    "bandAria": "Диапазон частот",
+    "band24": "2.4 ГГц",
+    "band56": "5 / 6 ГГц",
+    "graphsHint": "Клик — выбрать сеть · двойной клик — открыть карточку",
+    "offlineNote": "Сеть не встречалась в последнем сканировании (Offline). Показаны последние полученные данные.",
+    "noSelectionTitle": "Сеть не выбрана",
+    "noSelectionText": "Выберите строку в списке выше, чтобы увидеть её параметры.",
+    "noSelectionIesText": "Выберите строку в списке выше, чтобы разобрать её Information Elements.",
+    "iesSummaryPrefix": "Декодированное дерево Information Elements из beacon / probe response ·",
+    "iesSummarySuffix": "IE",
+    "band5": "5 ГГц",
+    "band6": "6 ГГц",
+    "graphModeAll": "Все",
+    "graphModeAria": "Какие графики показывать",
+    "countryAria": "Страна плана каналов",
+    "countryAuto": "Авто",
+    "countryAll": "Все каналы",
+    "countryWorld": "Мировой (00)",
+    "countryTitle": "План каналов из wireless-regdb",
+    "countryPlan": "План wireless-regdb: {code}",
+    "expandGraphBand": "Развернуть график {band}",
+    "collapseGraphBand": "Свернуть график {band}",
+    "paneCollapse": "Свернуть панель",
+    "paneMaximize": "Развернуть на весь экран",
+    "paneRestore": "Восстановить панели",
+    "splitterAria": "Изменить высоту списка сетей и нижней панели",
+    "splitterTitle": "Потяните, чтобы изменить высоту · двойной клик — сбросить",
+    "showList": "Показать список сетей",
+    "showBottom": "Показать графики и детали"
+  },
+  "filtersPanel": {
+    "aria": "Фильтры и сортировка",
+    "title": "Фильтры",
+    "collapse": "Свернуть панель фильтров",
+    "close": "Закрыть фильтры",
+    "quickTitle": "Быстрый отбор",
+    "quick": {
+      "connected": {
+        "label": "Только подключённая",
+        "hint": "Оставить только сеть, к которой сейчас подключён адаптер"
+      },
+      "hideHidden": {
+        "label": "Скрыть скрытые сети",
+        "hint": "Не показывать сети без SSID"
+      },
+      "onlyHidden": {
+        "label": "Только скрытые сети",
+        "hint": "Показывать только сети без SSID"
+      }
+    },
+    "quality": {
+      "title": "Качество",
+      "hint": "Качество сигнала",
+      "offline": {
+        "label": "Offline",
+        "hint": "Не встречались в последних сканированиях: показать только пропавшие сети"
+      },
+      "range80": "80–100%",
+      "range60": "60–79%",
+      "range40": "40–59%",
+      "range20": "20–39%",
+      "range0": "0–19%"
+    },
+    "standard": {
+      "title": "Стандарт",
+      "hint": "Поколение Wi-Fi / PHY"
+    },
+    "security": {
+      "title": "Защита",
+      "hint": "Тип защиты сети"
+    },
+    "band": {
+      "title": "Диапазон",
+      "hint": "Диапазон частот"
+    },
+    "width": {
+      "title": "Ширина канала",
+      "hint": "Ширина канала, включая многосегментные 80+80, 160+80 и 160+160 МГц"
+    },
+    "sort": {
+      "title": "Сортировка",
+      "reset": "сбросить",
+      "levelAria": "Уровень сортировки {index}",
+      "dirDescTitle": "По убыванию (нажмите для смены)",
+      "dirAscTitle": "По возрастанию (нажмите для смены)",
+      "dirDescAria": "По убыванию",
+      "dirAscAria": "По возрастанию",
+      "removeTitle": "Убрать уровень",
+      "removeAria": "Убрать уровень сортировки",
+      "hint": "Сети сравниваются по первому уровню; при равенстве — по следующему.",
+      "add": "Добавить уровень",
+      "resetAllTitle": "Сбросить всё: фильтры, поиск и сортировку",
+      "resetAllAria": "Сбросить всё",
+      "moveUpTitle": "Выше приоритетом",
+      "moveUpAria": "Переместить уровень сортировки вверх",
+      "moveDownTitle": "Ниже приоритетом",
+      "moveDownAria": "Переместить уровень сортировки вниз"
+    },
+    "reset": "Сбросить фильтры"
+  },
+  "table": {
+    "listAria": "Список сетей",
+    "offlineBadge": "Офлайн",
+    "offlineTitle": "Офлайн{since}: не встречалась в последнем сканировании, скрыта с графика спектра",
+    "offlineSince": " с {time}",
+    "offlineHiddenTitle": "Офлайн-сеть скрыта с графика до повторного появления в эфире",
+    "showOnGraphTitle": "Показывать на графике",
+    "showOnGraphAria": "Показывать «{name}» на графике",
+    "hideAllGraphAria": "Скрыть все сети с графиков",
+    "showAllGraphAria": "Показать все сети на графиках",
+    "hideAllGraphTitle": "Скрыть все отображаемые сети с графиков",
+    "showAllGraphTitle": "Показать все отображаемые сети на графиках",
+    "hiddenSsidTitle": "Скрытый SSID",
+    "currentConnection": "Текущее подключение",
+    "online": "в сети",
+    "laa": "Локальный MAC (LAA)",
+    "laaTitle": "Локальный MAC (LAA): второй hex-символ BSSID указывает на локально администрируемый адрес, производитель в OUI не найден",
+    "vendorUnknown": "Производитель не определён",
+    "actionsAria": "Действия для «{name}»",
+    "channelShort": "кан. {channel}",
+    "clientsShort": "{count} кл.",
+    "resizeAria": "Изменить ширину колонки {column}",
+    "resizeTitle": "Потяните, чтобы изменить ширину · двойной клик — сбросить",
+    "columns": {
+      "graph": "График",
+      "ssid": "SSID",
+      "signal": "Сигнал",
+      "quality": "Качество",
+      "bssid": "BSSID",
+      "vendor": "Производитель",
+      "rate": "Скорость",
+      "std": "Стд",
+      "sec": "Защита",
+      "ch": "Кан",
+      "band": "Диапазон",
+      "freq": "Част",
+      "width": "Ширина",
+      "beacons": "Beacon",
+      "data": "#Data",
+      "stdName": "Поколение Wi-Fi",
+      "wps": "WPS",
+      "firstSeen": "Впервые замечена",
+      "lastSeen": "Последний раз"
+    },
+    "colTitle": {
+      "graph": "Показывать сеть на графиках каналов",
+      "rate": "Максимальная скорость PHY, Мбит/с",
+      "std": "Поколение Wi-Fi",
+      "ch": "Канал",
+      "freq": "Частота, МГц",
+      "beacons": "Кадры beacon (в Windows — обнаружения при сканировании)",
+      "data": "Клиенты из QBSS Load (#Data)"
+    },
+    "empty": {
+      "scanningTitle": "Сканирование эфира…",
+      "scanningText": "Опрашиваем Wi-Fi адаптер и собираем список точек доступа.",
+      "noneTitle": "Сети не найдены",
+      "noneText": "Проверьте, что Wi-Fi адаптер включён, и запустите сканирование ещё раз.",
+      "scanAgain": "Сканировать",
+      "noMatchTitle": "Ничего не найдено",
+      "noMatchText": "Ни одна сеть не подходит под выбранные фильтры и поиск.",
+      "resetFilters": "Сбросить фильтры"
+    },
+    "menu": {
+      "connect": "Подключиться",
+      "reconnect": "Переподключиться",
+      "copySsid": "Копировать SSID",
+      "copyBssid": "Копировать BSSID",
+      "properties": "Свойства",
+      "remove": "Удалить из списка",
+      "removeDisabledTitle": "Нельзя удалить сеть текущего подключения",
+      "removeTitle": "Убрать из списка до следующего обнаружения",
+      "ignore": "Игнорировать сеть в сканировании",
+      "ignoreTitle": "Скрыть сеть из списка, счётчиков и графиков; вернуть можно в настройках → Игнорируемые сети"
+    },
+    "colMenu": {
+      "title": "Столбцы",
+      "showAll": "Показать все",
+      "standardOnly": "Только стандартные",
+      "restoreOrder": "Восстановить порядок столбцов",
+      "restoreOrderTitle": "Сбросить порядок и ширину столбцов по умолчанию",
+      "lastColumnTitle": "Хотя бы один столбец должен остаться видимым"
+    },
+    "sort": {
+      "ascTitle": "По возрастанию · нажмите для перехода к убыванию",
+      "descTitle": "По убыванию · нажмите, чтобы сбросить сортировку",
+      "noneTitle": "Нажмите для сортировки по возрастанию",
+      "ascAria": "По возрастанию",
+      "descAria": "По убыванию"
+    }
+  },
+  "details": {
+    "comment": {
+      "placeholder": "Заметка…",
+      "aria": "Комментарий к сети",
+      "title": "Локальная заметка: хранится только на этом компьютере",
+      "saved": "Сохранено"
+    },
+    "fields": {
+      "marker": "Маркер графика",
+      "name": "Name (SSID)",
+      "bssid": "MAC Address (BSSID)",
+      "comment": "Comment",
+      "vendor": "Vendor",
+      "strength": "Strength (dBm)",
+      "quality": "Quality (%)",
+      "type": "Type",
+      "mode": "Mode",
+      "channel": "Channel",
+      "band": "Band",
+      "frequency": "Frequency",
+      "width": "Width",
+      "streams": "Streams",
+      "utilization": "Utilization",
+      "clients": "Clients",
+      "security": "Security",
+      "encryption": "Encryption",
+      "auth": "Auth",
+      "wpsSupport": "WPS support",
+      "wpsVersion": "WPS version",
+      "deviceName": "Device Name",
+      "deviceModelName": "Device Model Name",
+      "deviceModelNumber": "Device Model Number",
+      "deviceManufacturer": "Device Manufacturer",
+      "country": "Country",
+      "achievable": "Achievable Rate",
+      "minRate": "Min Rate",
+      "maxRate": "Max Rate",
+      "supportedRates": "Supported Rates",
+      "beaconInterval": "Интервал beacon",
+      "beaconIntervalValue": "{tu} TU ({ms} мс)"
+    },
+    "titles": {
+      "marker": "Цвет купола сети на графике каналов",
+      "laa": "Локально администрируемый MAC-адрес (LAA): OUI не присвоен производителю",
+      "frequency": "{freq} МГц (центр {center})",
+      "centerFrequency": "Центр. частота {center} МГц · {segments}",
+      "streams": "Пространственные потоки (MIMO)",
+      "utilization": "Загрузка канала из QBSS Load",
+      "clients": "Клиенты из QBSS Load (#Data)",
+      "auth": "{akm}{enterprise}",
+      "enterpriseSuffix": " · Enterprise",
+      "wps": "Wi-Fi Protected Setup (Vendor IE 00-50-F2 subtype 4)",
+      "achievable": "Оценка по SNR = RSSI − Noise Level ({noise} dBm). Режим: {mode}{client}"
+    },
+    "wps": {
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    },
+    "country": {
+      "inRegDomain": "в рег. домене"
+    },
+    "achievable": {
+      "value": "{rate} · {mcs}{streams}x{streams} · SNR {snr} dB",
+      "valueNoMcs": "{rate} · {streams}x{streams} · SNR {snr} dB",
+      "belowThreshold": "SNR {snr} dB — ниже порога MCS 0",
+      "modeClient": "по параметрам клиента",
+      "modeAp": "по возможностям точки доступа",
+      "clientSuffix": " (Rx {rx}, Tx {tx})",
+      "mcsPrefix": "MCS {mcs} · "
+    },
+    "minRate": "{rate} · MCS 0",
+    "supported": {
+      "rates": "{rates} Мбит/с",
+      "mcs": "MCS 0–{max} ({count} {streams}, {standard})",
+      "streams": {
+        "one": "поток",
+        "few": "потока",
+        "many": "потоков",
+        "other": "потока"
+      }
+    },
+    "timeline": {
+      "aria": "Живой таймлайн выбранной сети",
+      "title": "Таймлайн сети",
+      "metricAria": "Метрика таймлайна",
+      "strength": "Strength, dBm",
+      "quality": "Quality, %",
+      "seriesStrength": "Strength, dBm",
+      "seriesQuality": "Quality, %",
+      "min": "Min",
+      "max": "Max",
+      "avg": "Avg",
+      "empty": "Нет истории измерений",
+      "foot": "Окно {min} мин · {count} замеров"
+    },
+    "ie": {
+      "empty": "В beacon / probe response этой сети не найдено Information Elements.",
+      "title": "Information Elements: {count} ({bytes} байт)",
+      "expandAllTitle": "Показать все узлы дерева",
+      "expandAll": "Развернуть всё",
+      "collapseAllTitle": "Свернуть все ветки",
+      "collapseAll": "Свернуть всё",
+      "copyTitle": "Скопировать дерево с табуляцией (как в Wireshark)",
+      "copied": "Скопировано",
+      "copy": "Копировать дерево IE",
+      "treeAria": "Дерево Information Elements",
+      "collapseNodeAria": "Свернуть узел",
+      "expandNodeAria": "Развернуть узел",
+      "collapseNode": "Свернуть",
+      "expandNode": "Развернуть",
+      "more": "… ещё {count} IE",
+      "id": "ID {id} · {length} байт",
+      "extId": "255 / расшир. {ext}",
+      "copyLine": "[{id}] {name} · {length} байт",
+      "root": "Information Elements",
+      "hexTitle": "Hex / ASCII",
+      "hexAria": "Сырые байты Information Elements: смещение, hex и ASCII",
+      "hexEmpty": "Сырые байты для этой сети недоступны.",
+      "selectHint": "Нажмите на поле в дереве, чтобы подсветить его байты",
+      "hexRange": {
+        "one": "Смещение: 0x{from}..0x{to} ({count} байт)",
+        "few": "Смещение: 0x{from}..0x{to} ({count} байта)",
+        "many": "Смещение: 0x{from}..0x{to} ({count} байт)",
+        "other": "Смещение: 0x{from}..0x{to} ({count} байта)"
+      },
+      "hexRangeEmpty": "Смещение: 0x{at} · нет данных",
+      "bitRulerAria": "Выделенное битовое поле",
+      "bitRulerTitle": "Нумерация битов LSB-first относительно первого байта выбранного поля",
+      "bitRulerCaption": "Биты",
+      "bitIndex": "бит {index}",
+      "bitValue": "биты {range}: {bits} = {hex} ({dec})",
+      "wordValue": "слово {hex} = {dec}",
+      "splitterAria": "Изменить ширину колонок Information Elements и Hex",
+      "splitterTitle": "Потяните, чтобы изменить ширину колонок · двойной клик — сбросить"
+    }
+  },
+  "sheet": {
+    "connected": "подключено",
+    "offline": "Офлайн",
+    "offlineSince": "Офлайн с {time}",
+    "offlineNotSeen": "Не встречалась в последнем сканировании",
+    "updatedManually": "обновлён вручную",
+    "refreshTitle": "Запросить свежие данные именно для этого BSSID",
+    "refreshing": "Обновление…",
+    "refresh": "Обновить",
+    "copyReportTitle": "Скопировать полный текстовый отчёт о сети",
+    "copyReport": "Копировать отчёт",
+    "closeAria": "Закрыть свойства сети",
+    "closeTitle": "Закрыть (Esc)",
+    "channelWord": "канал {channel}",
+    "note": "Снимок зафиксирован при открытии карточки. Фоновое сканирование его не перезаписывает — обновляйте вручную кнопкой «Обновить» или закройте карточку и откройте снова.",
+    "trendTitle": "Динамика RSSI",
+    "min": "мин",
+    "avg": "сред",
+    "max": "макс",
+    "samples": "замеров",
+    "connect": "Подключиться",
+    "reconnect": "Переподключиться",
+    "copySsid": "Копировать SSID",
+    "copyBssid": "Копировать BSSID",
+    "neighborsTitle": "Соседи по каналу",
+    "noNeighbors": "Других сетей на этом же канале не обнаружено.",
+    "advancedTitle": "Advanced details",
+    "ieCount": "{count} IE",
+    "ignore": "Игнорировать сеть в сканировании",
+    "ignoreTitle": "Скрыть сеть из списка, счётчиков и графиков; вернуть можно в настройках → Игнорируемые сети"
+  },
+  "connection": {
+    "pageTitle": "Текущее подключение",
+    "pageText": "Текущее состояние подключения адаптера и два живых графика во времени: уровень сигнала (Strength) и качество (Quality).",
+    "refreshTitle": "Опросить состояние подключения и графики прямо сейчас",
+    "refresh": "Обновить",
+    "noAdapterTitle": "Wi-Fi адаптер не выбран",
+    "noAdapterText": "Выберите беспроводной адаптер в верхней панели, чтобы увидеть текущее подключение.",
+    "loadErrorTitle": "Не удалось получить состояние подключения",
+    "retry": "Повторить",
+    "loadingTitle": "Получение состояния подключения…",
+    "loadingText": "Опрашиваем WLAN_CONNECTION_ATTRIBUTES у адаптера.",
+    "cardTitle": "Подключение",
+    "connected": "Подключено",
+    "disconnected": "Отключён",
+    "openCardTitle": "Открыть карточку сети",
+    "networkProperties": "Свойства сети",
+    "noActiveConnection": "Нет активного подключения",
+    "connectViaSystem": "Подключитесь к сети через системное меню Wi-Fi",
+    "table": {
+      "property": "Свойство",
+      "value": "Значение",
+      "adapter": "Адаптер",
+      "state": "Состояние",
+      "ssid": "SSID",
+      "bssid": "BSSID",
+      "profile": "Профиль",
+      "bssType": "Тип BSS",
+      "phyType": "Тип PHY",
+      "authentication": "Аутентификация",
+      "cipher": "Шифр",
+      "securityEnabled": "Защита включена",
+      "oneX": "802.1X",
+      "signalQuality": "Качество сигнала",
+      "rssi": "RSSI",
+      "rxRate": "Скорость RX",
+      "txRate": "Скорость TX"
+    },
+    "radio": {
+      "title": "Wireless radio",
+      "sub": "поддерживаемые стандарты адаптера",
+      "aria": "Поддерживаемые стандарты 802.11",
+      "supported": "{label} поддерживается адаптером{current}",
+      "current": " · текущий PHY",
+      "unsupported": "{label} не поддерживается адаптером",
+      "rawTitle": "Типы PHY адаптера (WLAN_INTERFACE_CAPABILITY.dot11PhyTypes)"
+    },
+    "disconnectTitle": "Отключить текущее Wi-Fi подключение (WlanDisconnect)",
+    "disconnecting": "Отключение…",
+    "disconnect": "Отключить",
+    "metric": {
+      "aria": "{title}, {unit}",
+      "updated": "обновлено {time}",
+      "noData": "нет данных",
+      "current": "Текущее",
+      "min": "Мин",
+      "max": "Макс",
+      "avg": "Сред"
+    },
+    "strength": "Strength",
+    "quality": "Quality",
+    "rssiEmpty": "Нет активного подключения — график RSSI появится после подключения",
+    "qualityEmpty": "Нет активного подключения — график качества появится после подключения",
+    "rxRate": "Скорость RX",
+    "txRate": "Скорость TX",
+    "samples": "Замеров"
+  },
+  "stats": {
+    "pageTitle": "Wireless statistics",
+    "pageText": "Счётчики PHY и MAC уровней по стандартам 802.11a/b/g/n/ac/ax/be. Отмечайте счётчики в таблице — они сразу появляются на живом графике.",
+    "refresh": "Обновить",
+    "live": {
+      "title": "Демо-источник: браузерный mock-бэкенд",
+      "polls": {
+        "one": "{count} опрос",
+        "few": "{count} опроса",
+        "many": "{count} опросов",
+        "other": "{count} опроса"
+      },
+      "tag": "в эфире"
+    },
+    "unavailableTitle": "Wireless statistics недоступны в нативной сборке",
+    "unavailableText": "Windows Native Wi-Fi API в этом бэкенде не отдаёт постандартные счётчики кадров PHY и MAC (802.11a/b/g/n/ac/ax/be) через WlanQueryInterface. Wi-Fly не подставляет вымышленные значения — живая статистика и таблица счётчиков доступны только в браузерном демо-режиме.",
+    "errorTitle": "Не удалось получить статистику",
+    "retry": "Повторить",
+    "loadingTitle": "Загрузка счётчиков…",
+    "loadingText": "Первый опрос PHY и MAC счётчиков.",
+    "banner": "Ошибка опроса статистики: {error}",
+    "tabsAria": "Уровень статистики",
+    "phyLayer": "Уровень PHY",
+    "macLayer": "Уровень MAC",
+    "hintPhy": "WLAN_PHY_FRAME_STATISTICS · 18 счётчиков",
+    "hintMac": "WLAN_MAC_FRAME_STATISTICS · 14 счётчиков",
+    "onChart": " · на графике: ",
+    "chartTitle": "Живые счётчики",
+    "chartText": "Суммарные значения выбранных счётчиков во времени · опрос каждые 1.5 с",
+    "legendAria": "Счётчики на графике",
+    "legendEmpty": "ничего не выбрано",
+    "chartEmpty": "Отметьте счётчики в таблице ниже, чтобы построить живой график",
+    "checkTitle": "Показывать на графике",
+    "checkboxAria": "Показывать «{name}» на графике",
+    "columns": {
+      "counter": "Счётчик",
+      "total": "Всего",
+      "description": "Описание"
+    }
+  },
+  "stations": {
+    "planned": "Monitor Mode и раздел станций запланированы на будущий выпуск."
+  },
+  "preferences": {
+    "title": "Настройки",
+    "subtitle": "Wi-Fly · внешний вид, интервалы, графики, сети и расчёт скоростей",
+    "closeAria": "Закрыть настройки",
+    "closeTitle": "Закрыть (Esc)",
+    "search": {
+      "placeholder": "Поиск по настройкам: тема, интервал, offline, SNR…",
+      "aria": "Поиск по настройкам",
+      "clearAria": "Очистить поиск по настройкам",
+      "clearTitle": "Очистить",
+      "count": "{shown} из {total}",
+      "total": {
+        "one": "{count} пункт",
+        "few": "{count} пункта",
+        "many": "{count} пунктов",
+        "other": "{count} пункта"
+      }
+    },
+    "empty": {
+      "title": "Ничего не найдено",
+      "text": "Нет настроек по запросу «{query}». Попробуйте другое слово или очистите поиск.",
+      "clear": "Очистить поиск"
+    },
+    "sections": {
+      "appearance": "Внешний вид и навигация",
+      "intervals": "Интервалы обновления",
+      "networks": "Список сетей",
+      "charts": "Графики и спектр",
+      "rates": "Расчёт скоростей и сигнала (SNR)"
+    },
+    "footer": {
+      "reset": "Сбросить по умолчанию",
+      "cancel": "Отмена",
+      "save": "Сохранить",
+      "ok": "OK"
+    },
+    "language": {
+      "title": "Язык интерфейса",
+      "description": "Авто следует языку системы; конкретный язык применяется сразу после сохранения.",
+      "keywords": "язык интерфейса локализация english русский language locale auto переводы locales папка open folder refresh translations",
+      "aria": "Язык интерфейса",
+      "auto": "Авто (системный)",
+      "openFolder": "Открыть папку переводов",
+      "openFolderTitle": "Открыть папку locales с эталонным en.template.json",
+      "opening": "Открываю…",
+      "refresh": "Обновить языки",
+      "refreshTitle": "Перечитать пользовательские *.json из папки locales",
+      "refreshing": "Обновляю…",
+      "externalHint": "Пользовательские переводы загружаются из папки locales: скопируйте en.template.json в новый файл с кодом языка в имени (например, de.json) и нажмите «Обновить языки».",
+      "folderOpened": "Папка открыта: {folder}",
+      "refreshed": "Языки обновлены: загружено пользовательских файлов — {loaded}.",
+      "refreshedFallback": "Языки обновлены: загружено пользовательских файлов — {loaded}. Папка приложения доступна только для чтения; файлы хранятся в {folder}.",
+      "skipped": "Пропущено некорректных файлов: {count}.",
+      "unknownError": "Неизвестная ошибка",
+      "openError": "Не удалось открыть папку переводов: {message}",
+      "refreshError": "Не удалось обновить языки: {message}",
+      "unavailable": "Внешние переводы доступны только в настольном приложении (сборка Tauri)."
+    },
+    "theme": {
+      "title": "Тема оформления",
+      "description": "Тёмная, светлая или автоматически по системной настройке Windows.",
+      "keywords": "theme dark light system тёмная светлая системная",
+      "aria": "Тема оформления",
+      "dark": "Тёмная",
+      "light": "Светлая",
+      "system": "Системная"
+    },
+    "navStyle": {
+      "title": "Стиль навигации",
+      "description": "Компактный режим — только иконки разделов в шапке, как в qui. Классические вкладки — с подписями.",
+      "keywords": "навигация вкладки компактный иконки qui tabs navigation",
+      "aria": "Стиль навигации",
+      "compact": "Компактные иконки",
+      "tabs": "Классические вкладки"
+    },
+    "animations": {
+      "title": "Режим производительности (без анимаций)",
+      "description": "Отключает переходы, анимации появления и плавную прокрутку интерфейса.",
+      "keywords": "анимации производительность движения motion",
+      "label": "Режим производительности (без анимаций)"
+    },
+    "rowDensity": {
+      "title": "Плотность строк таблицы",
+      "description": "Компактная уменьшает высоту строк, обычная — комфортные отступы.",
+      "keywords": "плотность строки таблица компактная обычная density",
+      "aria": "Плотность строк таблицы",
+      "compact": "Компактная",
+      "normal": "Обычная"
+    },
+    "resetColumns": {
+      "title": "Ширины колонок таблицы",
+      "description": "Сбрасывает ширины всех колонок к значениям по умолчанию. Текущие ширины сохраняются автоматически после перетаскивания границ заголовков.",
+      "keywords": "колонки ширина сброс таблица столбцы columns width",
+      "done": "Сброшено",
+      "button": "Сбросить ширины колонок"
+    },
+    "intervalSec": {
+      "title": "Список сетей",
+      "description": "Интервал фонового сканирования эфира и обновления списка сетей.",
+      "keywords": "интервал сканирование список сетей scan interval",
+      "label": "Интервал сканирования списка сетей, секунд",
+      "unit": "с"
+    },
+    "intervalConnectionSec": {
+      "title": "Текущее подключение",
+      "description": "Как часто опрашивать состояние текущего подключения и уровень сигнала.",
+      "keywords": "подключение соединение интервал connection",
+      "aria": "Интервал опроса текущего подключения",
+      "opt5": "5 с",
+      "opt10": "10 с"
+    },
+    "intervalStatsSec": {
+      "title": "Статистика PHY / MAC",
+      "description": "Период опроса счётчиков беспроводной статистики (в демо-режиме).",
+      "keywords": "статистика счётчики phy mac интервал stats",
+      "label": "Интервал опроса статистики PHY и MAC, секунд",
+      "unit": "с"
+    },
+    "intervalChartSec": {
+      "title": "Перерисовка графиков",
+      "description": "Как часто обновляется живой таймлайн выбранной сети.",
+      "keywords": "графики перерисовка интервал chart",
+      "label": "Интервал перерисовки графиков, секунд",
+      "unit": "с"
+    },
+    "pinConnected": {
+      "title": "Закреплять текущую подключённую сеть наверху",
+      "description": "Подключённая точка доступа всегда остаётся первой строкой списка независимо от сортировки.",
+      "keywords": "закреплять подключённая сеть наверху pin connected",
+      "aria": "Закреплять текущую подключённую сеть наверху"
+    },
+    "autoRemoveMissing": {
+      "title": "Окончательно удалять пропавшую сеть, если не видна дольше N минут",
+      "description": "Пропавшие сети остаются в списке как Offline, пока не появятся снова или пока не сработает этот таймер. Без таймера они удаляются кнопкой «Очистить».",
+      "keywords": "пропавшие offline неактивные удалять таймер минуты auto remove missing",
+      "autoAria": "Автоматически удалять пропавшие сети по таймеру",
+      "autoLabel": "Удалять автоматически",
+      "expireBefore": "не видна дольше",
+      "expireLabel": "Минут до окончательного удаления пропавшей сети",
+      "unit": "мин"
+    },
+    "chartWindowMin": {
+      "title": "Окно времени графиков",
+      "description": "Сколько последних минут сигнала показывать на живом таймлайне выбранной сети.",
+      "keywords": "окно времени график таймлайн минуты window",
+      "aria": "Окно времени графиков",
+      "opt1": "1 мин",
+      "opt3": "3 мин",
+      "opt5": "5 мин",
+      "opt10": "10 мин",
+      "opt15": "15 мин"
+    },
+    "fillSelectedDome": {
+      "title": "Заливать фон купола для выбранной сети",
+      "description": "Выделяет выбранный купол на графике каналов полупрозрачной заливкой цвета стандарта.",
+      "keywords": "заливка фон купол выбранная сеть fill dome",
+      "label": "Заливать фон купола для выбранной сети"
+    },
+    "spectrumMask": {
+      "title": "Рисовать фоновую спектральную маску",
+      "description": "Показывает шкалу уровня шума и плавную маску допустимых уровней сигнала под куполами.",
+      "keywords": "спектральная маска фон шум spectrum mask noise",
+      "label": "Рисовать фоновую спектральную маску"
+    },
+    "chartLayout": {
+      "title": "Расположение графиков 2.4, 5 и 6 ГГц",
+      "description": "Горизонтально — три графика рядом на широком экране (два и один на средних); вертикально — один под другим. Развёрнутый график всегда занимает всю область.",
+      "keywords": "расположение графиков горизонтально вертикально 2.4 5 6 ггц layout",
+      "aria": "Расположение графиков 2.4, 5 и 6 ГГц",
+      "horizontal": "Горизонтально (рядом)",
+      "vertical": "Вертикально"
+    },
+    "noiseLevelDbm": {
+      "title": "Noise Level",
+      "description": "Уровень шума эфира в dBm для расчёта SNR = RSSI − Noise Level. Допустимо от −100 до −70 dBm.",
+      "keywords": "noise level шум snr сигнал",
+      "label": "Уровень шума Noise Level, dBm",
+      "unit": "dBm"
+    },
+    "achievableMode": {
+      "title": "Режим Achievable Rate",
+      "description": "По возможностям точки доступа — потоки и модуляция берутся из HT / VHT / HE / EHT возможностей AP. По параметрам клиента — расчёт по числу потоков Rx / Tx клиента.",
+      "keywords": "achievable rate скорость snr потоки ap client",
+      "aria": "Режим Achievable Rate",
+      "ap": "По возможностям точки доступа",
+      "client": "По параметрам клиента"
+    },
+    "rxStreams": {
+      "title": "Rx Streams (потоки клиента)",
+      "description": "Число пространственных потоков приёма клиента для клиентского режима. По умолчанию 2x2.",
+      "keywords": "rx streams потоки клиент 2x2 приём",
+      "label": "Rx Streams клиента",
+      "unit": "× · {rx}x{tx}"
+    },
+    "txStreams": {
+      "title": "Tx Streams (потоки клиента)",
+      "description": "Число пространственных потоков передачи клиента для клиентского режима. По умолчанию 2x2.",
+      "keywords": "tx streams потоки клиент 2x2 передача",
+      "label": "Tx Streams клиента",
+      "unit": "× · {rx}x{tx}"
+    },
+    "country": {
+      "title": "Страна плана каналов",
+      "description": "Каналы на графиках строятся по правилам wireless-regdb выбранной страны. Авто — по Country IE из эфира; Все каналы — полный стандартный набор.",
+      "keywords": "страна каналы план wireless-regdb домен country regdb auto все каналы",
+      "aria": "Страна плана каналов",
+      "auto": "Авто (Country IE)",
+      "all": "Все каналы",
+      "world": "Мировой (00)"
+    },
+    "databases": {
+      "title": "Базы данных (IEEE OUI и RegDB)",
+      "itemTitle": "Базы производителей и регуляторных правил",
+      "description": "IEEE OUI определяет производителя по MAC-адресу; wireless-regdb задаёт разрешённые каналы и мощность по странам. Свежие копии скачиваются по HTTPS, проверяются и применяются сразу, а встроенные копии остаются офлайн-резервом.",
+      "keywords": "базы данных oui ieee regdb wireless-regdb обновление вендоры производители страны каналы update databases",
+      "button": "Обновить базы из интернета",
+      "buttonTitle": "Скачать свежие файлы IEEE OUI и wireless-regdb",
+      "updating": "Обновление…",
+      "success": "Базы обновлены: OUI — {oui} записей, RegDB — {countries} стран / {rules} правил ({time}).",
+      "lastUpdated": "Последнее обновление: {time} · OUI — {oui} записей · RegDB — {countries} стран / {rules} правил.",
+      "error": "Не удалось обновить базы: {message}",
+      "unknownError": "неизвестная ошибка",
+      "unavailable": "Обновление баз доступно только в настольном приложении (сборка Tauri).",
+      "downloadingOui": "Загрузка базы OUI...",
+      "downloadingRegdb": "Загрузка базы RegDB...",
+      "mb": "{value} МБ",
+      "progressAria": "Прогресс загрузки баз"
+    },
+    "signalStyle": {
+      "title": "Индикатор уровня сигнала",
+      "description": "Как показывать уровень сигнала рядом со значением dBm в таблице сетей и карточках на телефоне: 4 палочки или прогресс-бар.",
+      "keywords": "сигнал уровень индикатор палочки прогресс-бар signal strength indicator bars progress bar",
+      "aria": "Индикатор уровня сигнала",
+      "bars": "4 палочки (Bars)",
+      "progress": "Прогресс-бар (Progress bar)"
+    },
+    "ignored": {
+      "title": "Игнорируемые сети",
+      "description": "Скрытые точки доступа (чёрный список по BSSID). Они исключены из таблицы, счётчиков и графиков; любую можно вернуть в сканирование.",
+      "keywords": "игнорируемые сети черный список blacklist bssid скрытые игнор ignore",
+      "empty": "Игнорируемых сетей нет. Используйте «Игнорировать сеть в сканировании» в контекстном меню строки или в карточке деталей.",
+      "restore": "Вернуть в сканирование",
+      "restoreTitle": "Вернуть {name} в сканирование"
+    }
+  },
+  "app": {
+    "mainAria": "Содержимое Wi-Fly",
+    "toastCloseAria": "Скрыть уведомление",
+    "locationHint": " Разрешите Wi-Fly доступ к геолокации в параметрах Windows.",
+    "clipboardUnavailable": "Буфер обмена недоступен в этом окружении.",
+    "copyFailed": "Не удалось скопировать",
+    "motion": {
+      "onTitle": "Анимации включены",
+      "onText": "Переходы и анимации интерфейса активны.",
+      "offTitle": "Режим без анимаций включён",
+      "offText": "Все переходы, анимации и плавная прокрутка отключены."
+    },
+    "pause": {
+      "pausedTitle": "Автосканирование приостановлено",
+      "pausedText": "Список сетей и графики зафиксированы. Кнопка «Обновить» и мониторинг подключения продолжают работать.",
+      "resumedTitle": "Автосканирование возобновлено",
+      "resumedText": "Фоновое сканирование снова выполняется каждые {sec} с."
+    },
+    "monitor": {
+      "unavailableTitle": "Monitor Mode недоступен",
+      "unavailableText": "Monitor Mode недоступен в этой сборке.",
+      "onTitle": "Monitor Mode включён",
+      "onText": "Monitor Mode активен.",
+      "offTitle": "Monitor Mode выключен",
+      "offText": "Monitor Mode остановлен."
+    },
+    "details": {
+      "noAdapter": "Wi-Fi адаптер не выбран — обновить снимок невозможно. Выберите адаптер в верхней панели.",
+      "notFound": "Сеть {bssid} не найдена в свежем сканировании — возможно, точка доступа больше не в эфире. Показан прежний снимок.",
+      "notFoundTitle": "Сеть не найдена в эфире",
+      "refreshedTitle": "Снимок обновлён",
+      "refreshedText": "{name} · {rssi} dBm · канал {channel} · {width} МГц",
+      "refreshFailed": "Не удалось обновить снимок: {error}",
+      "refreshFailedTitle": "Ошибка обновления снимка",
+      "copiedTitle": "Отчёт скопирован",
+      "copiedText": "«{name}» · снимок от {time} · {count} IE"
+    },
+    "scan": {
+      "noAdapterTitle": "Адаптер не выбран",
+      "noAdapterText": "Выберите Wi-Fi адаптер в верхней панели.",
+      "doneTitle": "Сканирование завершено",
+      "doneText": "Найдено {count} {networks} в эфире.",
+      "errorTitle": "Ошибка сканирования"
+    },
+    "clear": {
+      "removedTitle": "Удалено {count} {networks}",
+      "removedText": "Сети со статусом Offline (не встречавшиеся в последнем сканировании) убраны из списка.",
+      "noneTitle": "Неактивных сетей нет",
+      "noneText": "Все сети в списке обнаружены в последнем сканировании."
+    },
+    "snapshot": {
+      "savedTitle": "Снимок эфира сохранён",
+      "savedText": "{file} · {count} {networks}",
+      "saveFailed": "Не удалось сохранить снимок",
+      "invalidJson": "Файл не является корректным JSON",
+      "loadedTitle": "Снимок эфира загружен",
+      "loadedText": "{file} · {count} {networks}. Автосканирование на паузе — режим снимка.",
+      "openFailed": "Не удалось открыть снимок",
+      "exitedTitle": "Режим снимка закрыт",
+      "exitedPaused": "Автосканирование на паузе — нажмите «Старт» или «Обновить».",
+      "exitedRunning": "Фоновое сканирование возобновляется автоматически.",
+      "bannerText": "Режим снимка · снимок от {time} · {count} {networks}{adapter}. Автосканирование на паузе.",
+      "bannerExit": "Выйти из снимка"
+    },
+    "export": {
+      "doneTitle": "CSV экспортирован",
+      "doneText": "{file} · {count} {networks} (отображаемые строки)",
+      "failedTitle": "Не удалось экспортировать CSV"
+    },
+    "copy": {
+      "ssidTitle": "SSID скопирован",
+      "bssidTitle": "BSSID скопирован"
+    },
+    "remove": {
+      "connectedTitle": "Нельзя удалить текущее подключение",
+      "connectedText": "Сначала отключитесь от сети или выберите другую.",
+      "doneTitle": "Сеть убрана из списка",
+      "doneText": "{name} · {bssid}. Она появится снова, если попадёт в следующее сканирование."
+    },
+    "connect": {
+      "flyoutTitle": "Открыто системное окно Wi-Fi",
+      "flyoutText": "Windows не подключается к конкретному BSSID напрямую: выберите сеть в списке и нажмите «Подключиться».",
+      "doneTitle": "Подключение выполнено",
+      "doneText": "{name} · {bssid}",
+      "failedTitle": "Не удалось подключиться"
+    },
+    "disconnect": {
+      "doneTitle": "Подключение разорвано",
+      "doneText": "Адаптер отключён от текущей сети.",
+      "failedTitle": "Не удалось отключиться"
+    },
+    "prefs": {
+      "savedTitle": "Настройки сохранены",
+      "savedText": "Навигация: {nav} · тема: {theme} · сети: каждые {sec} с",
+      "navCompact": "компактные иконки",
+      "navTabs": "классические вкладки",
+      "themeDark": "тёмная",
+      "themeLight": "светлая",
+      "themeSystem": "системная"
+    },
+    "ignore": {
+      "doneTitle": "Сеть игнорируется",
+      "doneText": "{name} · {bssid} скрыта из списка, счётчиков и графиков. Вернуть можно в настройках → Игнорируемые сети."
+    }
+  },
+  "charts": {
+    "mhz": "МГц",
+    "spectrumEmpty24": "Нет сетей в диапазоне 2.4 ГГц",
+    "spectrumEmpty56": "Нет сетей в диапазоне 5 / 6 ГГц",
+    "spectrumAria24": "Спектр каналов диапазона 2.4 ГГц",
+    "spectrumAria56": "Спектр каналов диапазонов 5 и 6 ГГц",
+    "connected": "подключено",
+    "channel": "канал {channel}",
+    "tipHint": "Клик — выбрать · двойной клик — карточка",
+    "noData": "Нет данных",
+    "timeseriesAria": "График во времени",
+    "noHistory": "Нет истории замеров",
+    "signalAria": "Динамика сигнала",
+    "spectrumEmpty5": "Нет сетей в диапазоне 5 ГГц",
+    "spectrumAria5": "Спектр каналов диапазона 5 ГГц",
+    "spectrumEmpty6": "Нет сетей в диапазоне 6 ГГц",
+    "spectrumAria6": "Спектр каналов диапазона 6 ГГц",
+    "noise": "Шум {noise} дБм",
+    "tipLevel": "{rssi} дБм · {quality}%"
+  },
+  "mock": {
+    "stats": {
+      "tx_frames": "Кадры, переданные PHY-уровнем, включая повторы",
+      "tx_multicast": "Широковещательные и групповые кадры на передачу",
+      "tx_failed": "Кадры, которые не удалось передать",
+      "tx_retry": "Повторные передачи после отсутствия ACK",
+      "tx_multiple_retry": "Кадры, переданные более одного раза",
+      "tx_max_lifetime": "Кадры, отброшенные по превышению времени жизни TX",
+      "tx_fragments": "Фрагменты переданных кадров",
+      "rts_success": "Успешные обмены RTS/CTS",
+      "rts_failure": "Неудачные запросы RTS",
+      "ack_failure": "Не получено подтверждение ACK",
+      "rx_frames": "Кадры, принятые PHY-уровнем",
+      "rx_multicast": "Принятые широковещательные и групповые кадры",
+      "rx_promiscuous": "Кадры в режиме монитора (недоступно в обычном режиме)",
+      "rx_max_lifetime": "Кадры, отброшенные по превышению времени жизни RX",
+      "rx_duplicate": "Обнаруженные дубликаты кадров",
+      "rx_fragments": "Принятые фрагменты кадров",
+      "rx_promiscuous_fragments": "Фрагменты, принятые в режиме монитора",
+      "fcs_error": "Ошибки контрольной суммы кадра (CRC)",
+      "mac_tx": "Кадры, переданные MAC-уровнем",
+      "mac_rx": "Кадры, принятые MAC-уровнем",
+      "wep_excluded": "Кадры, исключённые из-за WEP",
+      "tkip_local_mic": "Ошибки локальной проверки MIC (TKIP)",
+      "tkip_replays": "Обнаруженные повторы TKIP",
+      "tkip_icv": "Ошибки целостности TKIP (ICV)",
+      "ccmp_replays": "Обнаруженные повторы CCMP",
+      "ccmp_decrypt": "Ошибки расшифровки CCMP",
+      "wep_undecryptable": "Не расшифрованные WEP-кадры",
+      "wep_icv": "Ошибки целостности WEP (ICV)",
+      "decrypt_success": "Успешно расшифрованные кадры",
+      "decrypt_failure": "Неудачные попытки расшифровки",
+      "handshake_failures": "Неудачные четырёхэтапные рукопожатия WPA",
+      "tkip_countermeasures": "Срабатывания контрмер TKIP"
+    },
+    "statNames": {
+      "tx_frames": "Переданные кадры",
+      "tx_multicast": "Переданные групповые",
+      "tx_failed": "Неудачные передачи",
+      "tx_retry": "Повторные передачи",
+      "tx_multiple_retry": "Многократные повторы",
+      "tx_max_lifetime": "Превышение времени жизни TX",
+      "tx_fragments": "Переданные фрагменты",
+      "rts_success": "Успешные RTS",
+      "rts_failure": "Неудачные RTS",
+      "ack_failure": "Ошибки ACK",
+      "rx_frames": "Принятые кадры",
+      "rx_multicast": "Принятые групповые",
+      "rx_promiscuous": "Принятые в режиме мониторинга",
+      "rx_max_lifetime": "Превышение времени жизни RX",
+      "rx_duplicate": "Дубликаты кадров",
+      "rx_fragments": "Принятые фрагменты",
+      "rx_promiscuous_fragments": "Фрагменты в режиме мониторинга",
+      "fcs_error": "Ошибки FCS",
+      "mac_tx": "Переданные кадры (MAC)",
+      "mac_rx": "Принятые кадры (MAC)",
+      "wep_excluded": "Исключённые из-за WEP",
+      "tkip_local_mic": "Ошибки локального MIC (TKIP)",
+      "tkip_replays": "Повторы TKIP",
+      "tkip_icv": "Ошибки ICV (TKIP)",
+      "ccmp_replays": "Повторы CCMP",
+      "ccmp_decrypt": "Ошибки расшифровки CCMP",
+      "wep_undecryptable": "Не расшифрованные WEP-кадры",
+      "wep_icv": "Ошибки ICV (WEP)",
+      "decrypt_success": "Успешные расшифровки",
+      "decrypt_failure": "Неудачные расшифровки",
+      "handshake_failures": "Неудачные 4-этапные рукопожатия WPA",
+      "tkip_countermeasures": "Срабатывания контрмер TKIP"
+    }
+  },
+  "about": {
+    "title": "О программе",
+    "tagline": "Анализатор и сканер Wi-Fi",
+    "license": "GPL-3.0",
+    "licenseTitle": "GNU General Public License v3.0",
+    "description": "Кроссплатформенный анализатор и сканер Wi-Fi сетей: обнаружение сетей в реальном времени, графики сигнала и спектра, разбор информационных элементов 802.11, определение производителей и регуляторные планы стран — нативно в Windows и с браузерной демо-версией для быстрого просмотра.",
+    "version": "Версия",
+    "build": "Сборка",
+    "developer": "Разработчик",
+    "developerName": "leroyjunkin",
+    "source": "Исходный код",
+    "sourceLink": "https://github.com/leroyjunkin/wi-fly",
+    "sourceAria": "Открыть исходный код на GitHub (в новой вкладке)",
+    "sourceTitle": "https://github.com/leroyjunkin/wi-fly",
+    "footer": "Бесплатно и открыто, лицензия GPL-3.0",
+    "closeAria": "Закрыть окно «О программе»",
+    "closeTitle": "Закрыть (Esc)",
+    "button": "О программе",
+    "buttonTitle": "О программе Wi-Fly"
+  }
+}

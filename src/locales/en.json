@@ -1,0 +1,1457 @@
+{
+  "meta": {
+    "name": "English",
+    "nativeName": "English",
+    "bcp47": "en-US",
+    "title": "Wi-Fly — Wi-Fi analyzer"
+  },
+  "common": {
+    "yes": "yes",
+    "no": "no",
+    "networksWord": {
+      "one": "network",
+      "other": "networks"
+    },
+    "hiddenNetwork": "Hidden network",
+    "signalQualityAria": "Signal quality {quality}%",
+    "copied": "Copied",
+    "copyFailed": "Could not copy to clipboard",
+    "units": {
+      "dbm": "dBm",
+      "percent": "%"
+    }
+  },
+  "format": {
+    "band": "{band} GHz",
+    "rssi": "{rssi} dBm",
+    "rateMbps": "{value} Mbps",
+    "rateGbps": "{value} Gbps",
+    "width": "{width} MHz",
+    "segment": "{width} MHz @ {center} MHz",
+    "bytesMore": " … (+{count} bytes)",
+    "clockFallback": "--:--:--",
+    "mhz": "{value} MHz",
+    "percent": "{value}%"
+  },
+  "quality": {
+    "excellent": "Excellent",
+    "good": "Good",
+    "fair": "Fair",
+    "weak": "Weak",
+    "veryWeak": "Very weak"
+  },
+  "security": {
+    "group": {
+      "open": "Open",
+      "wep": "WEP",
+      "wpa": "WPA",
+      "wpa-wpa2": "WPA/WPA2",
+      "wpa2": "WPA2",
+      "wpa2-wpa3": "WPA2/WPA3",
+      "wpa3": "WPA3",
+      "owe": "OWE",
+      "wpa3-ent-192": "WPA3 192-bit"
+    },
+    "short": {
+      "open": "Open",
+      "wep": "WEP",
+      "wpa": "WPA",
+      "wpa-wpa2": "WPA/WPA2",
+      "wpa2": "WPA2",
+      "wpa2-wpa3": "WPA2/WPA3",
+      "wpa3": "WPA3",
+      "owe": "OWE",
+      "wpa3-ent-192": "WPA3-192"
+    }
+  },
+  "titlebar": {
+    "brandSub": "Wi-Fi analyzer",
+    "window": {
+      "minimize": "Minimize",
+      "maximize": "Maximize",
+      "restore": "Restore",
+      "close": "Close"
+    },
+    "openAbout": "About Wi-Fly"
+  },
+  "tabs": {
+    "scanner": "Scanner",
+    "connection": "Current connection",
+    "connectionShort": "Connection",
+    "stats": "Wireless statistics",
+    "statsShort": "Statistics",
+    "navAria": "Wi-Fly sections",
+    "expand": "Expand navigation",
+    "collapse": "Collapse navigation",
+    "expandShort": "Expand",
+    "collapseShort": "Collapse",
+    "settings": "Settings"
+  },
+  "statusbar": {
+    "aria": "Scanning status",
+    "networksFound": "Networks found:",
+    "active": "Active:",
+    "displayed": "Displayed:",
+    "mode": {
+      "scanError": "scan error",
+      "snapshot": "spectrum snapshot from {time}",
+      "paused": "paused · auto-scan stopped",
+      "scanning": "scanning…",
+      "autoRefresh": "auto-refresh every {sec} s"
+    },
+    "searchingAdapter": "searching for adapter…",
+    "adapterNotFound": "adapter not found",
+    "database": {
+      "oui": "Downloading OUI database...",
+      "regdb": "Downloading RegDB database...",
+      "mb": "{value} MB",
+      "progressAria": "Database download progress"
+    }
+  },
+  "data": {
+    "backend": {
+      "no": "No",
+      "supported": "Supported",
+      "required": "Required",
+      "connected": "Connected",
+      "disconnected": "Disconnected",
+      "notReady": "Not ready",
+      "adHoc": "Ad-hoc network",
+      "disconnecting": "Disconnecting",
+      "connecting": "Connecting",
+      "searching": "Searching for network",
+      "authenticating": "Authenticating",
+      "unknown": "Unknown",
+      "infrastructure": "Infrastructure",
+      "wifiAdapter": "Wi-Fi adapter"
+    },
+    "securityLabels": {
+      "open": "Open network (no encryption)",
+      "wep": "WEP (legacy encryption)",
+      "wpaPersonal": "WPA-Personal (TKIP)",
+      "wpaEnterprise": "WPA-Enterprise (802.1X)",
+      "wpa2WpaCompat": "WPA2 + WPA (compatibility mode)",
+      "wpa3Wpa2Transition": "WPA3-Personal (SAE) + WPA2 (transition mode)",
+      "wpa3EntWpa2Transition": "WPA3-Enterprise + WPA2 (transition mode)",
+      "wpa2PersonalEnterprise": "WPA2-Personal (PSK) + WPA2-Enterprise (802.1X)",
+      "wpa2Personal": "WPA2-Personal (PSK / SHA256)",
+      "wpa2Enterprise": "WPA2-Enterprise (802.1X)",
+      "rsnWpa2": "RSN (WPA2)",
+      "wpa3Personal": "WPA3-Personal (SAE)",
+      "enhancedOpen": "Enhanced Open (OWE)",
+      "wpa3Enterprise": "WPA3-Enterprise (802.1X-SHA256/384)",
+      "wpa3Ent192": "WPA3-Enterprise 192-bit (GCMP-256)"
+    }
+  },
+  "filters": {
+    "gen": {
+      "wifi7": {
+        "label": "Wi-Fi 7 (be)",
+        "hint": "802.11be / EHT"
+      },
+      "wifi6": {
+        "label": "Wi-Fi 6E / 6 (ax)",
+        "hint": "802.11ax / HE"
+      },
+      "wifi5": {
+        "label": "Wi-Fi 5 (ac)",
+        "hint": "802.11ac / VHT"
+      },
+      "wifi4": {
+        "label": "Wi-Fi 4 (n)",
+        "hint": "802.11n / HT"
+      },
+      "g": {
+        "label": "802.11g (ERP)",
+        "hint": "ERP · 2.4 GHz"
+      },
+      "b": {
+        "label": "802.11b (DSSS)",
+        "hint": "DSSS · 2.4 GHz"
+      },
+      "a": {
+        "label": "802.11a (OFDM)",
+        "hint": "OFDM · 5 GHz"
+      }
+    },
+    "security": {
+      "wpa3": {
+        "label": "WPA3",
+        "hint": "WPA3, WPA2/WPA3, OWE, 192-bit"
+      },
+      "wpa2": {
+        "label": "WPA2",
+        "hint": "WPA2 (CCMP) and transition modes"
+      },
+      "wpa": {
+        "label": "WPA",
+        "hint": "WPA (TKIP)"
+      },
+      "wep": {
+        "label": "WEP",
+        "hint": "Legacy WEP encryption"
+      },
+      "open": {
+        "label": "Open",
+        "hint": "Open networks without encryption"
+      }
+    }
+  },
+  "sort": {
+    "signal": {
+      "label": "Signal (dBm)",
+      "hint": "RSSI level"
+    },
+    "quality": {
+      "label": "Quality (%)",
+      "hint": "Signal quality percentage"
+    },
+    "generation": {
+      "label": "Generation",
+      "hint": "Wi-Fi 7 → Legacy"
+    },
+    "security": {
+      "label": "Security",
+      "hint": "WPA3 → Open"
+    },
+    "band": {
+      "label": "Band",
+      "hint": "2.4 / 5 / 6 GHz"
+    },
+    "width": {
+      "label": "Channel width",
+      "hint": "20 → 320 MHz"
+    },
+    "channel": {
+      "label": "Channel",
+      "hint": "Band, then channel number"
+    },
+    "rate": {
+      "label": "Rate",
+      "hint": "Max PHY rate"
+    },
+    "beacons": {
+      "label": "Beacons",
+      "hint": "Beacon frames heard (scan discoveries on Windows)"
+    },
+    "stations": {
+      "label": "#Data (STA)",
+      "hint": "Client count from QBSS Load"
+    },
+    "vendor": {
+      "label": "Vendor",
+      "hint": "Vendor OUI"
+    },
+    "ssid": {
+      "label": "Network name",
+      "hint": "SSID"
+    },
+    "bssid": {
+      "label": "BSSID",
+      "hint": "Access point MAC address"
+    },
+    "channelSearch": "channel {channel}",
+    "achievable": {
+      "label": "Achievable Rate",
+      "hint": "SNR-based estimate"
+    },
+    "type": {
+      "label": "Type",
+      "hint": "BSS type"
+    },
+    "mode": {
+      "label": "Mode",
+      "hint": "Wi-Fi generation / standard / PHY"
+    },
+    "freq": {
+      "label": "Frequency",
+      "hint": "Frequency, MHz"
+    },
+    "streams": {
+      "label": "Streams",
+      "hint": "Spatial streams (MIMO)"
+    },
+    "utilization": {
+      "label": "Utilization",
+      "hint": "Channel load from QBSS Load"
+    },
+    "comment": {
+      "label": "Comment",
+      "hint": "Local note stored on this computer"
+    },
+    "encryption": {
+      "label": "Encryption",
+      "hint": "Cipher suites"
+    },
+    "auth": {
+      "label": "Auth",
+      "hint": "AKM suites"
+    },
+    "wpsSupport": {
+      "label": "WPS support",
+      "hint": "Wi-Fi Protected Setup support"
+    },
+    "wps": {
+      "label": "WPS",
+      "hint": "WPS version"
+    },
+    "deviceName": {
+      "label": "Device Name",
+      "hint": "WPS device name"
+    },
+    "deviceModelName": {
+      "label": "Device Model Name",
+      "hint": "WPS device model name"
+    },
+    "deviceModelNumber": {
+      "label": "Device Model Number",
+      "hint": "WPS device model number"
+    },
+    "deviceManufacturer": {
+      "label": "Device Manufacturer",
+      "hint": "WPS device manufacturer"
+    },
+    "country": {
+      "label": "Country",
+      "hint": "Country code from the Country IE"
+    },
+    "minRate": {
+      "label": "Min Rate",
+      "hint": "Minimum supported basic rate"
+    },
+    "supportedRates": {
+      "label": "Supported Rates",
+      "hint": "Basic rates / MCS set"
+    },
+    "firstSeen": {
+      "label": "First seen",
+      "hint": "Time the network was first discovered"
+    },
+    "lastSeen": {
+      "label": "Last seen",
+      "hint": "Time the network was last seen"
+    }
+  },
+  "errors": {
+    "snapshot": {
+      "notObject": "The file does not contain a snapshot JSON object",
+      "notWifly": "This is not a Wi-Fly spectrum snapshot (missing app: \"wifly\" and networks fields)",
+      "noNetworks": "The snapshot contains no valid networks"
+    },
+    "adapterNotSelected": "Wi-Fi adapter is not selected",
+    "backend": {
+      "wlanError": "{action} (Windows code {code}).{hint}",
+      "actions": {
+        "wlanConnect": "Failed to connect to the WLAN AutoConfig service",
+        "adapters": "Failed to get the Wi-Fi adapter list",
+        "bssList": "Failed to get the BSS network list",
+        "scan": "Failed to start the Wi-Fi scan",
+        "connection": "Failed to get current connection data",
+        "disconnect": "Failed to disconnect Wi-Fi"
+      },
+      "hints": {
+        "code5": " Access is denied: Windows blocks scanning without location permission. Enable location services and allow desktop apps to access your location (Settings → Privacy & security → Location).",
+        "code50": " The operation is not supported by the adapter driver.",
+        "code87": " Invalid request parameter.",
+        "code1168": " Element not found (the adapter may have been disabled).",
+        "code1062": " The WLAN AutoConfig service is stopped — start it.",
+        "code31_1167": " The device or service is unavailable."
+      },
+      "invalidAdapter": "Invalid adapter ID: {value}",
+      "adapterGone": "The selected Wi-Fi adapter is no longer available",
+      "incompleteConnection": "The driver returned incomplete current connection data",
+      "openFlyout": "Failed to open the Windows network list: {error}",
+      "openLocation": "Failed to open location settings: {error}",
+      "thread": "Internal thread error: {error}",
+      "appDataDir": "Failed to access the application data folder: {error}",
+      "prepareLocales": "Failed to prepare the translations folder: {error}",
+      "readLocales": "Failed to read the translations folder: {error}",
+      "openLocales": "Failed to open the translations folder: {error}"
+    }
+  },
+  "warnings": {
+    "noLocation": "Windows did not allow a new network scan (code 5 — no location access); the last available data is shown.",
+    "scanCode": "The adapter returned a scan warning (code {code}); the last available data is shown.",
+    "scanFailed": "The adapter reported a scan failure; the last available data is shown."
+  },
+  "report": {
+    "filters": {
+      "snapshot": "Wi-Fly snapshot (JSON)",
+      "csv": "CSV table"
+    },
+    "dialogs": {
+      "saveCsvTitle": "Export networks to CSV",
+      "saveSnapshotTitle": "Save spectrum snapshot",
+      "openSnapshotTitle": "Open spectrum snapshot"
+    },
+    "csv": {
+      "ssid": "SSID",
+      "bssid": "BSSID",
+      "vendor": "Vendor",
+      "rssi": "RSSI (dBm)",
+      "quality": "Quality (%)",
+      "band": "Band (GHz)",
+      "channel": "Channel",
+      "frequency": "Frequency (MHz)",
+      "centerFrequency": "Center frequency (MHz)",
+      "width": "Width (MHz)",
+      "segments": "Segments",
+      "standard": "Standard",
+      "generation": "Generation",
+      "phy": "PHY",
+      "security": "Security",
+      "pmf": "PMF",
+      "enterprise": "Enterprise",
+      "akmSuites": "AKM suites",
+      "cipherSuites": "Cipher suites",
+      "maxRate": "Max rate (Mbps)",
+      "rates": "Rates (Mbps)",
+      "beaconInterval": "Beacon interval (ms)",
+      "clients": "Clients (#Data)",
+      "channelUtilization": "Channel utilization (%)",
+      "availableCapacity": "Available capacity",
+      "country": "Country",
+      "inRegDomain": "In regulatory domain",
+      "bssType": "BSS type",
+      "features": "Features",
+      "firstSeen": "First seen",
+      "lastSeen": "Last seen",
+      "seenCount": "Scans seen",
+      "ieCount": "IE count"
+    },
+    "network": {
+      "title": "Wi-Fly — network card",
+      "ssid": "SSID",
+      "bssid": "BSSID",
+      "vendor": "Vendor",
+      "state": "State",
+      "stateConnected": "current connection",
+      "stateDisconnected": "not connected",
+      "snapshot": "Snapshot",
+      "updatedManually": "Updated manually",
+      "signalSection": "— Signal —",
+      "rssi": "RSSI",
+      "quality": "Quality",
+      "rssiHistory": "RSSI for session",
+      "rssiHistoryValue": "min {min}, max {max}, avg {avg} dBm",
+      "historySamples": "Samples in history",
+      "channelBand": "Channel / band",
+      "frequency": "Frequency",
+      "frequencyValue": "{mhz} MHz",
+      "centerFrequency": "Center frequency",
+      "width": "Width",
+      "channelLoad": "Channel load",
+      "clients": "Clients (#Data)",
+      "availableCapacity": "Available capacity",
+      "radioSection": "— Radio —",
+      "standard": "Standard",
+      "bssType": "BSS type",
+      "country": "Country",
+      "inRegDomain": "in reg. domain",
+      "beaconInterval": "Beacon interval",
+      "beaconValue": "{tu} TU / {ms} ms",
+      "maxRate": "Max rate",
+      "phyRates": "PHY rates",
+      "securitySection": "— Security —",
+      "security": "Security",
+      "pmf": "PMF",
+      "enterprise": "Enterprise",
+      "akm": "AKM",
+      "ciphers": "Ciphers",
+      "capabilitiesSection": "— Capabilities —",
+      "features": "Features",
+      "capabilities": "Capabilities",
+      "firstSeen": "First seen",
+      "lastSeen": "Last seen",
+      "scansWith": "Scans with network",
+      "ieSection": "— Information Elements: {count} ({bytes} bytes) —",
+      "noData": "  no data",
+      "ieLine": "{index}. [{id}] {name} · {length} bytes",
+      "neighborsSection": "— Channel neighbors —",
+      "noNeighbors": "  no other networks on this channel"
+    }
+  },
+  "toolbar": {
+    "controlsAria": "Scanning controls",
+    "panelsAria": "Panels and settings",
+    "railExpandTitle": "Expand navigation (180 px)",
+    "railCollapseTitle": "Collapse navigation (48 px)",
+    "filtersExpand": "Expand filters",
+    "filtersCollapse": "Collapse filters",
+    "start": "Start",
+    "pause": "Pause",
+    "pauseTitleStart": "Start auto-scanning",
+    "pauseTitlePause": "Pause auto-scanning (the current list is frozen)",
+    "refresh": "Refresh",
+    "refreshTitle": "Refresh network list (F5)",
+    "clear": "Clear",
+    "clearTitle": "Clear inactive networks (not seen in the last scan)",
+    "snapshot": "Snapshot",
+    "snapshotSaveTitle": "Save spectrum snapshot to JSON",
+    "open": "Open",
+    "openTitle": "Open spectrum snapshot from JSON",
+    "exportCsvTitle": "Export displayed networks to CSV",
+    "searchPlaceholder": "Search: SSID, BSSID, vendor…",
+    "searchAria": "Search networks",
+    "searchClearAria": "Clear search",
+    "searchClearTitle": "Clear search",
+    "reducedMotionAria": "Reduced motion mode",
+    "reducedMotionOff": "Reduced motion mode: off",
+    "reducedMotionOn": "Reduced motion mode: on",
+    "themeToggleAria": "Toggle theme",
+    "themeLightTitle": "Light theme",
+    "themeDarkTitle": "Dark theme",
+    "adapterPicker": {
+      "aria": "Select Wi-Fi adapter",
+      "menuAria": "Wi-Fi adapters",
+      "heading": "Wi-Fi adapters",
+      "searching": "Searching adapters…",
+      "noneSelected": "No adapter selected",
+      "meta": "{state} · up to {generation}",
+      "polling": "Polling adapters…",
+      "notFound": "No adapters found",
+      "refreshing": "Refreshing…",
+      "refresh": "Refresh adapter list"
+    },
+    "startLiveTitle": "Leave Snapshot mode and start live scanning",
+    "refreshSnapshotTitle": "Leave Snapshot mode and scan live air (F5)",
+    "nativeApi": "Native Wi-Fi API",
+    "csv": "CSV",
+    "searchToggleTitle": "Search networks"
+  },
+  "scanner": {
+    "graphsTab": "Channel Graphs",
+    "detailsTab": "Network details",
+    "iesTab": "Advanced details",
+    "filtersExpand": "Expand filters panel",
+    "filtersExpandActive": "Expand filters panel · active: {count}",
+    "filters": "Filters",
+    "activeFiltersTitle": "Active filters: {count}",
+    "listAria": "Network list",
+    "networksTitle": "Networks",
+    "offlineBadgeTitle": "Not seen in the last scan: stay in the list but hidden from the spectrum chart",
+    "offlineWord": "Offline",
+    "hintTap": "Tap — properties and selection for charts",
+    "hintDesktop": "Click — select · double-click — properties · right-click — menu · Enter / Space",
+    "bottomAria": "Charts and details",
+    "bottomTabsAria": "Bottom panel",
+    "bandAria": "Frequency band",
+    "band24": "2.4 GHz",
+    "band56": "5 / 6 GHz",
+    "graphsHint": "Click — select network · double-click — open card",
+    "offlineNote": "The network was not seen in the last scan (Offline). The last received data is shown.",
+    "noSelectionTitle": "No network selected",
+    "noSelectionText": "Select a row in the list above to see its parameters.",
+    "noSelectionIesText": "Select a row in the list above to inspect its Information Elements.",
+    "iesSummaryPrefix": "Decoded Information Elements tree from beacon / probe response ·",
+    "iesSummarySuffix": "IE",
+    "band5": "5 GHz",
+    "band6": "6 GHz",
+    "graphModeAll": "All",
+    "graphModeAria": "Charts to show",
+    "countryAria": "Channel plan country",
+    "countryAuto": "Auto",
+    "countryAll": "All channels",
+    "countryWorld": "World (00)",
+    "countryTitle": "Channel plan from wireless-regdb",
+    "countryPlan": "wireless-regdb plan: {code}",
+    "expandGraphBand": "Expand {band} chart",
+    "collapseGraphBand": "Collapse {band} chart",
+    "paneCollapse": "Collapse panel",
+    "paneMaximize": "Expand to full screen",
+    "paneRestore": "Restore split view",
+    "splitterAria": "Resize network list and bottom panel",
+    "splitterTitle": "Drag to resize · double-click to reset",
+    "showList": "Show network list",
+    "showBottom": "Show graphs and details"
+  },
+  "filtersPanel": {
+    "aria": "Filters and sorting",
+    "title": "Filters",
+    "collapse": "Collapse filters panel",
+    "close": "Close filters",
+    "quickTitle": "Quick filters",
+    "quick": {
+      "connected": {
+        "label": "Connected only",
+        "hint": "Keep only the network the adapter is currently connected to"
+      },
+      "hideHidden": {
+        "label": "Hide hidden networks",
+        "hint": "Do not show networks without an SSID"
+      },
+      "onlyHidden": {
+        "label": "Hidden networks only",
+        "hint": "Show only networks without an SSID"
+      }
+    },
+    "quality": {
+      "title": "Quality",
+      "hint": "Signal quality",
+      "offline": {
+        "label": "Offline",
+        "hint": "Not seen in recent scans: show only missing networks"
+      },
+      "range80": "80–100%",
+      "range60": "60–79%",
+      "range40": "40–59%",
+      "range20": "20–39%",
+      "range0": "0–19%"
+    },
+    "standard": {
+      "title": "Standard",
+      "hint": "Wi-Fi generation / PHY"
+    },
+    "security": {
+      "title": "Security",
+      "hint": "Network security type"
+    },
+    "band": {
+      "title": "Band",
+      "hint": "Frequency band"
+    },
+    "width": {
+      "title": "Channel Width",
+      "hint": "Channel width, including multi-segment 80+80, 160+80 and 160+160 MHz"
+    },
+    "sort": {
+      "title": "Sorting",
+      "reset": "reset",
+      "levelAria": "Sort level {index}",
+      "dirDescTitle": "Descending (click to switch)",
+      "dirAscTitle": "Ascending (click to switch)",
+      "dirDescAria": "Descending",
+      "dirAscAria": "Ascending",
+      "removeTitle": "Remove level",
+      "removeAria": "Remove sort level",
+      "hint": "Networks are compared by the first level; ties are resolved by the next one.",
+      "add": "Add level",
+      "resetAllTitle": "Reset everything: filters, search and sorting",
+      "resetAllAria": "Reset everything",
+      "moveUpTitle": "Higher priority",
+      "moveUpAria": "Move sort level up",
+      "moveDownTitle": "Lower priority",
+      "moveDownAria": "Move sort level down"
+    },
+    "reset": "Reset filters"
+  },
+  "table": {
+    "listAria": "Network list",
+    "offlineBadge": "Offline",
+    "offlineTitle": "Offline{since}: not seen in the last scan, hidden from the spectrum chart",
+    "offlineSince": " since {time}",
+    "offlineHiddenTitle": "Offline networks are hidden from the graph until they reappear on air",
+    "showOnGraphTitle": "Show on graph",
+    "showOnGraphAria": "Show “{name}” on the graph",
+    "hideAllGraphAria": "Hide all networks from graphs",
+    "showAllGraphAria": "Show all networks on graphs",
+    "hideAllGraphTitle": "Hide all displayed networks from graphs",
+    "showAllGraphTitle": "Show all displayed networks on graphs",
+    "hiddenSsidTitle": "Hidden SSID",
+    "currentConnection": "Current connection",
+    "online": "online",
+    "laa": "Locally administered MAC (LAA)",
+    "laaTitle": "Locally administered MAC (LAA): the second hex digit of the BSSID indicates a locally administered address; no OUI vendor found",
+    "vendorUnknown": "Vendor not determined",
+    "actionsAria": "Actions for “{name}”",
+    "channelShort": "ch {channel}",
+    "clientsShort": "{count} cl.",
+    "resizeAria": "Resize column {column}",
+    "resizeTitle": "Drag to resize · double-click to reset",
+    "columns": {
+      "graph": "Graph",
+      "ssid": "SSID",
+      "signal": "Signal",
+      "quality": "Quality",
+      "bssid": "BSSID",
+      "vendor": "Vendor",
+      "rate": "Rate",
+      "std": "Std",
+      "sec": "Security",
+      "ch": "Ch",
+      "band": "Band",
+      "freq": "Freq",
+      "width": "Width",
+      "beacons": "Beacons",
+      "data": "#Data",
+      "stdName": "Wi-Fi generation",
+      "wps": "WPS",
+      "firstSeen": "First seen",
+      "lastSeen": "Last seen"
+    },
+    "colTitle": {
+      "graph": "Show network on channel graphs",
+      "rate": "Maximum PHY rate, Mbps",
+      "std": "Wi-Fi generation",
+      "ch": "Channel",
+      "freq": "Frequency, MHz",
+      "beacons": "Beacon frames heard (scan discoveries on Windows)",
+      "data": "Clients from QBSS Load (#Data)"
+    },
+    "empty": {
+      "scanningTitle": "Scanning the air…",
+      "scanningText": "Querying the Wi-Fi adapter and collecting access points.",
+      "noneTitle": "No networks found",
+      "noneText": "Make sure the Wi-Fi adapter is enabled and start scanning again.",
+      "scanAgain": "Scan",
+      "noMatchTitle": "Nothing found",
+      "noMatchText": "No network matches the selected filters and search.",
+      "resetFilters": "Reset filters"
+    },
+    "menu": {
+      "connect": "Connect",
+      "reconnect": "Reconnect",
+      "copySsid": "Copy SSID",
+      "copyBssid": "Copy BSSID",
+      "properties": "Properties",
+      "remove": "Remove from list",
+      "removeDisabledTitle": "Cannot remove the network of the current connection",
+      "removeTitle": "Remove from the list until it is discovered again",
+      "ignore": "Ignore network in scanning",
+      "ignoreTitle": "Hide the network from the list, counters and charts; restore it in Preferences → Ignored networks"
+    },
+    "colMenu": {
+      "title": "Columns",
+      "showAll": "Show all",
+      "standardOnly": "Standard only",
+      "restoreOrder": "Restore columns order",
+      "restoreOrderTitle": "Reset column order and widths to defaults",
+      "lastColumnTitle": "At least one column must stay visible"
+    },
+    "sort": {
+      "ascTitle": "Sorted ascending · click to switch to descending",
+      "descTitle": "Sorted descending · click to reset sorting",
+      "noneTitle": "Click to sort ascending",
+      "ascAria": "Sorted ascending",
+      "descAria": "Sorted descending"
+    }
+  },
+  "details": {
+    "comment": {
+      "placeholder": "Note…",
+      "aria": "Network comment",
+      "title": "Local note: stored only on this computer",
+      "saved": "Saved"
+    },
+    "fields": {
+      "marker": "Chart marker",
+      "name": "Name (SSID)",
+      "bssid": "MAC Address (BSSID)",
+      "comment": "Comment",
+      "vendor": "Vendor",
+      "strength": "Strength (dBm)",
+      "quality": "Quality (%)",
+      "type": "Type",
+      "mode": "Mode",
+      "channel": "Channel",
+      "band": "Band",
+      "frequency": "Frequency",
+      "width": "Width",
+      "streams": "Streams",
+      "utilization": "Utilization",
+      "clients": "Clients",
+      "security": "Security",
+      "encryption": "Encryption",
+      "auth": "Auth",
+      "wpsSupport": "WPS support",
+      "wpsVersion": "WPS version",
+      "deviceName": "Device Name",
+      "deviceModelName": "Device Model Name",
+      "deviceModelNumber": "Device Model Number",
+      "deviceManufacturer": "Device Manufacturer",
+      "country": "Country",
+      "achievable": "Achievable Rate",
+      "minRate": "Min Rate",
+      "maxRate": "Max Rate",
+      "supportedRates": "Supported Rates",
+      "beaconInterval": "Beacon interval",
+      "beaconIntervalValue": "{tu} TU ({ms} ms)"
+    },
+    "titles": {
+      "marker": "Color of the network's dome on the channel graph",
+      "laa": "Locally administered MAC address (LAA): the OUI is not assigned to a vendor",
+      "frequency": "{freq} MHz (center {center})",
+      "centerFrequency": "Center frequency {center} MHz · {segments}",
+      "streams": "Spatial streams (MIMO)",
+      "utilization": "Channel load from QBSS Load",
+      "clients": "Clients from QBSS Load (#Data)",
+      "auth": "{akm}{enterprise}",
+      "enterpriseSuffix": " · Enterprise",
+      "wps": "Wi-Fi Protected Setup (Vendor IE 00-50-F2 subtype 4)",
+      "achievable": "Estimate from SNR = RSSI − Noise Level ({noise} dBm). Mode: {mode}{client}"
+    },
+    "wps": {
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    },
+    "country": {
+      "inRegDomain": "in reg. domain"
+    },
+    "achievable": {
+      "value": "{rate} · {mcs}{streams}x{streams} · SNR {snr} dB",
+      "valueNoMcs": "{rate} · {streams}x{streams} · SNR {snr} dB",
+      "belowThreshold": "SNR {snr} dB — below MCS 0 threshold",
+      "modeClient": "by client parameters",
+      "modeAp": "by access point capabilities",
+      "clientSuffix": " (Rx {rx}, Tx {tx})",
+      "mcsPrefix": "MCS {mcs} · "
+    },
+    "minRate": "{rate} · MCS 0",
+    "supported": {
+      "rates": "{rates} Mbps",
+      "mcs": "MCS 0–{max} ({count} {streams}, {standard})",
+      "streams": {
+        "one": "stream",
+        "other": "streams"
+      }
+    },
+    "timeline": {
+      "aria": "Live timeline of the selected network",
+      "title": "Network timeline",
+      "metricAria": "Timeline metric",
+      "strength": "Strength, dBm",
+      "quality": "Quality, %",
+      "seriesStrength": "Strength, dBm",
+      "seriesQuality": "Quality, %",
+      "min": "Min",
+      "max": "Max",
+      "avg": "Avg",
+      "empty": "No measurement history",
+      "foot": "Window {min} min · {count} samples"
+    },
+    "ie": {
+      "empty": "No Information Elements found in the beacon / probe response of this network.",
+      "title": "Information Elements: {count} ({bytes} bytes)",
+      "expandAllTitle": "Expand all tree nodes",
+      "expandAll": "Expand all",
+      "collapseAllTitle": "Collapse all branches",
+      "collapseAll": "Collapse all",
+      "copyTitle": "Copy tab-indented tree (like Wireshark)",
+      "copied": "Copied",
+      "copy": "Copy IE tree",
+      "treeAria": "Information Elements tree",
+      "collapseNodeAria": "Collapse node",
+      "expandNodeAria": "Expand node",
+      "collapseNode": "Collapse",
+      "expandNode": "Expand",
+      "more": "… {count} more IE",
+      "id": "ID {id} · {length} bytes",
+      "extId": "255 / ext {ext}",
+      "copyLine": "[{id}] {name} · {length} bytes",
+      "root": "Information Elements",
+      "hexTitle": "Hex / ASCII",
+      "hexAria": "Raw Information Elements bytes: offset, hexadecimal and ASCII",
+      "hexEmpty": "No raw bytes available for this network.",
+      "selectHint": "Click a field in the tree to highlight its bytes",
+      "hexRange": {
+        "one": "Offset: 0x{from}..0x{to} ({count} byte)",
+        "other": "Offset: 0x{from}..0x{to} ({count} bytes)"
+      },
+      "hexRangeEmpty": "Offset: 0x{at} · no data",
+      "bitRulerAria": "Selected bit field",
+      "bitRulerTitle": "LSB-first bit indices relative to the first byte of the selected field",
+      "bitRulerCaption": "Bits",
+      "bitIndex": "bit {index}",
+      "bitValue": "bits {range}: {bits} = {hex} ({dec})",
+      "wordValue": "word {hex} = {dec}",
+      "splitterAria": "Resize the Information Elements and Hex columns",
+      "splitterTitle": "Drag to resize the columns · double-click to reset"
+    }
+  },
+  "sheet": {
+    "connected": "connected",
+    "offline": "Offline",
+    "offlineSince": "Offline since {time}",
+    "offlineNotSeen": "Not seen in the last scan",
+    "updatedManually": "updated manually",
+    "refreshTitle": "Request fresh data for this BSSID",
+    "refreshing": "Refreshing…",
+    "refresh": "Refresh",
+    "copyReportTitle": "Copy a full text report of the network",
+    "copyReport": "Copy report",
+    "closeAria": "Close network properties",
+    "closeTitle": "Close (Esc)",
+    "channelWord": "channel {channel}",
+    "note": "The snapshot is frozen when the card is opened. Background scanning does not overwrite it — refresh manually with the “Refresh” button, or close the card and open it again.",
+    "trendTitle": "RSSI dynamics",
+    "min": "min",
+    "avg": "avg",
+    "max": "max",
+    "samples": "samples",
+    "connect": "Connect",
+    "reconnect": "Reconnect",
+    "copySsid": "Copy SSID",
+    "copyBssid": "Copy BSSID",
+    "neighborsTitle": "Channel neighbors",
+    "noNeighbors": "No other networks found on the same channel.",
+    "advancedTitle": "Advanced details",
+    "ieCount": "{count} IE",
+    "ignore": "Ignore network in scanning",
+    "ignoreTitle": "Hide the network from the list, counters and charts; restore it in Preferences → Ignored networks"
+  },
+  "connection": {
+    "pageTitle": "Current connection",
+    "pageText": "Current state of the adapter connection and two live time charts: signal strength (Strength) and quality (Quality).",
+    "refreshTitle": "Poll connection state and charts right now",
+    "refresh": "Refresh",
+    "noAdapterTitle": "Wi-Fi adapter is not selected",
+    "noAdapterText": "Select a wireless adapter in the top bar to see the current connection.",
+    "loadErrorTitle": "Failed to get connection state",
+    "retry": "Retry",
+    "loadingTitle": "Getting connection state…",
+    "loadingText": "Querying WLAN_CONNECTION_ATTRIBUTES from the adapter.",
+    "cardTitle": "Connection",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "openCardTitle": "Open network card",
+    "networkProperties": "Network properties",
+    "noActiveConnection": "No active connection",
+    "connectViaSystem": "Connect to a network via the system Wi-Fi menu",
+    "table": {
+      "property": "Property",
+      "value": "Value",
+      "adapter": "Adapter",
+      "state": "State",
+      "ssid": "SSID",
+      "bssid": "BSSID",
+      "profile": "Profile",
+      "bssType": "BSS Type",
+      "phyType": "PHY Type",
+      "authentication": "Authentication",
+      "cipher": "Cipher",
+      "securityEnabled": "Security enabled",
+      "oneX": "802.1X",
+      "signalQuality": "Signal quality",
+      "rssi": "RSSI",
+      "rxRate": "RX rate",
+      "txRate": "TX rate"
+    },
+    "radio": {
+      "title": "Wireless radio",
+      "sub": "standards supported by the adapter",
+      "aria": "Supported 802.11 standards",
+      "supported": "{label} is supported by the adapter{current}",
+      "current": " · current PHY",
+      "unsupported": "{label} is not supported by the adapter",
+      "rawTitle": "WLAN_INTERFACE_CAPABILITY.dot11PhyTypes"
+    },
+    "disconnectTitle": "Disconnect the current Wi-Fi connection (WlanDisconnect)",
+    "disconnecting": "Disconnecting…",
+    "disconnect": "Disconnect",
+    "metric": {
+      "aria": "{title}, {unit}",
+      "updated": "updated {time}",
+      "noData": "no data",
+      "current": "Current",
+      "min": "Min",
+      "max": "Max",
+      "avg": "Avg"
+    },
+    "strength": "Strength",
+    "quality": "Quality",
+    "rssiEmpty": "No active connection — the RSSI chart will appear after connecting",
+    "qualityEmpty": "No active connection — the quality chart will appear after connecting",
+    "rxRate": "RX rate",
+    "txRate": "TX rate",
+    "samples": "Samples"
+  },
+  "stats": {
+    "pageTitle": "Wireless statistics",
+    "pageText": "PHY and MAC layer counters by 802.11a/b/g/n/ac/ax/be standard. Tick counters in the table — they appear on the live chart immediately.",
+    "refresh": "Refresh",
+    "live": {
+      "title": "Demo source: browser mock backend",
+      "polls": {
+        "one": "{count} poll",
+        "other": "{count} polls"
+      },
+      "tag": "live"
+    },
+    "unavailableTitle": "Wireless statistics are unavailable in the native build",
+    "unavailableText": "The Windows Native Wi-Fi API in this backend does not expose per-standard PHY and MAC frame counters (802.11a/b/g/n/ac/ax/be) via WlanQueryInterface. Wi-Fly does not substitute made-up values — live statistics and the counter table are available only in the browser demo mode.",
+    "errorTitle": "Failed to get statistics",
+    "retry": "Retry",
+    "loadingTitle": "Loading counters…",
+    "loadingText": "First poll of the PHY and MAC counters.",
+    "banner": "Statistics polling error: {error}",
+    "tabsAria": "Statistics layer",
+    "phyLayer": "PHY layer",
+    "macLayer": "MAC layer",
+    "hintPhy": "WLAN_PHY_FRAME_STATISTICS · 18 counters",
+    "hintMac": "WLAN_MAC_FRAME_STATISTICS · 14 counters",
+    "onChart": " · on chart: ",
+    "chartTitle": "Live counters",
+    "chartText": "Cumulative values of selected counters over time · polled every 1.5 s",
+    "legendAria": "Counters on the chart",
+    "legendEmpty": "nothing selected",
+    "chartEmpty": "Tick counters in the table below to build a live chart",
+    "checkTitle": "Show on chart",
+    "checkboxAria": "Show “{name}” on the chart",
+    "columns": {
+      "counter": "Counter",
+      "total": "Total",
+      "description": "Description"
+    }
+  },
+  "stations": {
+    "planned": "Monitor Mode & Stations are planned for a future release."
+  },
+  "preferences": {
+    "title": "Settings",
+    "subtitle": "Wi-Fly · appearance, intervals, charts, networks and rate calculation",
+    "closeAria": "Close settings",
+    "closeTitle": "Close (Esc)",
+    "search": {
+      "placeholder": "Search settings: theme, interval, offline, SNR…",
+      "aria": "Search settings",
+      "clearAria": "Clear settings search",
+      "clearTitle": "Clear",
+      "count": "{shown} of {total}",
+      "total": {
+        "one": "{count} item",
+        "other": "{count} items"
+      }
+    },
+    "empty": {
+      "title": "Nothing found",
+      "text": "No settings match “{query}”. Try another word or clear the search.",
+      "clear": "Clear search"
+    },
+    "sections": {
+      "appearance": "Appearance and navigation",
+      "intervals": "Refresh intervals",
+      "networks": "Network list",
+      "charts": "Charts and spectrum",
+      "rates": "Rate and signal (SNR) calculation"
+    },
+    "footer": {
+      "reset": "Reset to defaults",
+      "cancel": "Cancel",
+      "save": "Save",
+      "ok": "OK"
+    },
+    "language": {
+      "title": "Interface language",
+      "description": "Auto follows the system language; a specific language overrides it immediately after saving.",
+      "keywords": "язык интерфейса локализация english русский language locale auto переводы locales папка open folder refresh translations",
+      "aria": "Interface language",
+      "auto": "Auto (system)",
+      "openFolder": "Open translations folder",
+      "openFolderTitle": "Open the locales folder with the en.template.json reference",
+      "opening": "Opening…",
+      "refresh": "Refresh languages",
+      "refreshTitle": "Reload user *.json files from the locales folder",
+      "refreshing": "Refreshing…",
+      "externalHint": "User translations are loaded from the locales folder: copy en.template.json to a new file named de.json (use the language code as the file name) and click Refresh languages.",
+      "folderOpened": "Folder opened: {folder}",
+      "refreshed": "Languages refreshed: loaded user files — {loaded}.",
+      "refreshedFallback": "Languages refreshed: loaded user files — {loaded}. The app folder is read-only; files are stored in {folder}.",
+      "skipped": "Skipped invalid files: {count}.",
+      "unknownError": "Unknown error",
+      "openError": "Could not open the translations folder: {message}",
+      "refreshError": "Could not refresh languages: {message}",
+      "unavailable": "External translations are available only in the desktop app (Tauri build)."
+    },
+    "theme": {
+      "title": "Color theme",
+      "description": "Dark, light, or derived automatically from the Windows system setting.",
+      "keywords": "theme dark light system тёмная светлая системная",
+      "aria": "Color theme",
+      "dark": "Dark",
+      "light": "Light",
+      "system": "System"
+    },
+    "navStyle": {
+      "title": "Navigation style",
+      "description": "Compact mode shows only section icons in the header, like qui. Classic tabs show labels.",
+      "keywords": "навигация вкладки компактный иконки qui tabs navigation",
+      "aria": "Navigation style",
+      "compact": "Compact icons",
+      "tabs": "Classic tabs"
+    },
+    "animations": {
+      "title": "Performance mode (no animations)",
+      "description": "Disables transitions, appear animations and smooth scrolling of the interface.",
+      "keywords": "анимации производительность движения motion",
+      "label": "Performance mode (no animations)"
+    },
+    "rowDensity": {
+      "title": "Table row density",
+      "description": "Compact reduces row height; normal keeps comfortable padding.",
+      "keywords": "плотность строки таблица компактная обычная density",
+      "aria": "Table row density",
+      "compact": "Compact",
+      "normal": "Normal"
+    },
+    "resetColumns": {
+      "title": "Table column widths",
+      "description": "Resets the widths of all columns to defaults. Current widths are saved automatically after dragging header borders.",
+      "keywords": "колонки ширина сброс таблица столбцы columns width",
+      "done": "Reset",
+      "button": "Reset column widths"
+    },
+    "intervalSec": {
+      "title": "Network list",
+      "description": "Background air scanning and network list refresh interval.",
+      "keywords": "интервал сканирование список сетей scan interval",
+      "label": "Network list scan interval, seconds",
+      "unit": "s"
+    },
+    "intervalConnectionSec": {
+      "title": "Current connection",
+      "description": "How often to poll the current connection state and signal level.",
+      "keywords": "подключение соединение интервал connection",
+      "aria": "Current connection polling interval",
+      "opt5": "5 s",
+      "opt10": "10 s"
+    },
+    "intervalStatsSec": {
+      "title": "PHY / MAC statistics",
+      "description": "Polling period of wireless statistics counters (demo mode).",
+      "keywords": "статистика счётчики phy mac интервал stats",
+      "label": "PHY and MAC statistics polling interval, seconds",
+      "unit": "s"
+    },
+    "intervalChartSec": {
+      "title": "Chart redraw",
+      "description": "How often the live timeline of the selected network is updated.",
+      "keywords": "графики перерисовка интервал chart",
+      "label": "Chart redraw interval, seconds",
+      "unit": "s"
+    },
+    "pinConnected": {
+      "title": "Pin the currently connected network to the top",
+      "description": "The connected access point always stays the first row of the list regardless of sorting.",
+      "keywords": "закреплять подключённая сеть наверху pin connected",
+      "aria": "Pin the currently connected network to the top"
+    },
+    "autoRemoveMissing": {
+      "title": "Permanently remove a missing network after it has not been seen for N minutes",
+      "description": "Missing networks stay in the list as Offline until they reappear or this timer fires. Without the timer they are removed with the Clear button.",
+      "keywords": "пропавшие offline неактивные удалять таймер минуты auto remove missing",
+      "autoAria": "Automatically remove missing networks by timer",
+      "autoLabel": "Remove automatically",
+      "expireBefore": "not seen for longer than",
+      "expireLabel": "Minutes until a missing network is permanently removed",
+      "unit": "min"
+    },
+    "chartWindowMin": {
+      "title": "Chart time window",
+      "description": "How many recent minutes of signal to show on the live timeline of the selected network.",
+      "keywords": "окно времени график таймлайн минуты window",
+      "aria": "Chart time window",
+      "opt1": "1 min",
+      "opt3": "3 min",
+      "opt5": "5 min",
+      "opt10": "10 min",
+      "opt15": "15 min"
+    },
+    "fillSelectedDome": {
+      "title": "Fill the dome background for the selected network",
+      "description": "Highlights the selected dome on the channel graph with a translucent fill of the standard color.",
+      "keywords": "заливка фон купол выбранная сеть fill dome",
+      "label": "Fill the dome background for the selected network"
+    },
+    "spectrumMask": {
+      "title": "Draw the background spectrum mask",
+      "description": "Shows the noise floor scale and a smooth mask of allowed signal levels under the domes.",
+      "keywords": "спектральная маска фон шум spectrum mask noise",
+      "label": "Draw the background spectrum mask"
+    },
+    "chartLayout": {
+      "title": "Layout of 2.4, 5 and 6 GHz charts",
+      "description": "Horizontal puts three charts side by side on a wide screen (two plus one on medium widths); vertical stacks them. A maximized chart always fills the whole area.",
+      "keywords": "расположение графиков горизонтально вертикально 2.4 5 6 ггц layout",
+      "aria": "Layout of 2.4, 5 and 6 GHz charts",
+      "horizontal": "Horizontal (side by side)",
+      "vertical": "Vertical"
+    },
+    "noiseLevelDbm": {
+      "title": "Noise Level",
+      "description": "Air noise floor in dBm for SNR = RSSI − Noise Level. Allowed range is −100 to −70 dBm.",
+      "keywords": "noise level шум snr сигнал",
+      "label": "Noise Level, dBm",
+      "unit": "dBm"
+    },
+    "achievableMode": {
+      "title": "Achievable Rate mode",
+      "description": "Access point capabilities — streams and modulation come from the AP's HT / VHT / HE / EHT capabilities. Client parameters — calculated from the client's Rx / Tx stream count.",
+      "keywords": "achievable rate скорость snr потоки ap client",
+      "aria": "Achievable Rate mode",
+      "ap": "By access point capabilities",
+      "client": "By client parameters"
+    },
+    "rxStreams": {
+      "title": "Rx Streams (client streams)",
+      "description": "Number of client receive spatial streams for client mode. Default is 2x2.",
+      "keywords": "rx streams потоки клиент 2x2 приём",
+      "label": "Client Rx Streams",
+      "unit": "× · {rx}x{tx}"
+    },
+    "txStreams": {
+      "title": "Tx Streams (client streams)",
+      "description": "Number of client transmit spatial streams for client mode. Default is 2x2.",
+      "keywords": "tx streams потоки клиент 2x2 передача",
+      "label": "Client Tx Streams",
+      "unit": "× · {rx}x{tx}"
+    },
+    "country": {
+      "title": "Channel plan country",
+      "description": "Channels on the Channel Graphs follow the wireless-regdb rules of the selected country. Auto takes the Country IE from the air; All channels shows the full standard set.",
+      "keywords": "страна каналы план wireless-regdb домен country regdb auto все каналы",
+      "aria": "Channel plan country",
+      "auto": "Auto (Country IE)",
+      "all": "All channels",
+      "world": "World (00)"
+    },
+    "databases": {
+      "title": "Databases (IEEE OUI and RegDB)",
+      "itemTitle": "Vendor and regulatory databases",
+      "description": "IEEE OUI resolves the hardware vendor by MAC address; wireless-regdb defines allowed channels and transmit power per country. Fresh copies are downloaded over HTTPS, validated and applied immediately, while the built-in copies remain as an offline fallback.",
+      "keywords": "базы данных oui ieee regdb wireless-regdb обновление вендоры производители страны каналы update databases",
+      "button": "Update databases from the internet",
+      "buttonTitle": "Download fresh IEEE OUI and wireless-regdb files",
+      "updating": "Updating…",
+      "success": "Databases updated: OUI — {oui} entries, RegDB — {countries} countries / {rules} rules ({time}).",
+      "lastUpdated": "Last updated: {time} · OUI — {oui} entries · RegDB — {countries} countries / {rules} rules.",
+      "error": "Could not update databases: {message}",
+      "unknownError": "Unknown error",
+      "unavailable": "Database updates are available only in the desktop app (Tauri build).",
+      "downloadingOui": "Downloading OUI database...",
+      "downloadingRegdb": "Downloading RegDB database...",
+      "mb": "{value} MB",
+      "progressAria": "Database download progress"
+    },
+    "signalStyle": {
+      "title": "Signal strength indicator",
+      "description": "How the signal level is shown next to dBm in the network table and phone cards: four bars or a progress bar.",
+      "keywords": "сигнал уровень индикатор палочки прогресс-бар signal strength indicator bars progress bar",
+      "aria": "Signal strength indicator",
+      "bars": "4 bars (Bars)",
+      "progress": "Progress bar (Progress bar)"
+    },
+    "ignored": {
+      "title": "Ignored networks",
+      "description": "Hidden access points (blacklist by BSSID). They are excluded from the table, counters and charts; return any of them to scanning.",
+      "keywords": "игнорируемые сети черный список blacklist bssid скрытые игнор ignore",
+      "empty": "No ignored networks. Use “Ignore network in scanning” in a row context menu or the details card.",
+      "restore": "Return to scanning",
+      "restoreTitle": "Return {name} to scanning"
+    }
+  },
+  "app": {
+    "mainAria": "Wi-Fly content",
+    "toastCloseAria": "Dismiss notification",
+    "locationHint": " Allow Wi-Fly access to location in Windows settings.",
+    "clipboardUnavailable": "Clipboard is not available in this environment.",
+    "copyFailed": "Failed to copy",
+    "motion": {
+      "onTitle": "Animations enabled",
+      "onText": "Interface transitions and animations are active.",
+      "offTitle": "Reduced motion mode enabled",
+      "offText": "All transitions, animations and smooth scrolling are disabled."
+    },
+    "pause": {
+      "pausedTitle": "Auto-scanning paused",
+      "pausedText": "The network list and charts are frozen. The Refresh button and connection monitoring keep working.",
+      "resumedTitle": "Auto-scanning resumed",
+      "resumedText": "Background scanning runs again every {sec} s."
+    },
+    "monitor": {
+      "unavailableTitle": "Monitor Mode is unavailable",
+      "unavailableText": "Monitor Mode is not available in this build.",
+      "onTitle": "Monitor Mode enabled",
+      "onText": "Monitor Mode is active.",
+      "offTitle": "Monitor Mode disabled",
+      "offText": "Monitor Mode has been stopped."
+    },
+    "details": {
+      "noAdapter": "Wi-Fi adapter is not selected — the snapshot cannot be refreshed. Select an adapter in the top bar.",
+      "notFound": "Network {bssid} was not found in a fresh scan — the access point may no longer be on air. The previous snapshot is shown.",
+      "notFoundTitle": "Network not found on air",
+      "refreshedTitle": "Snapshot refreshed",
+      "refreshedText": "{name} · {rssi} dBm · channel {channel} · {width} MHz",
+      "refreshFailed": "Failed to refresh the snapshot: {error}",
+      "refreshFailedTitle": "Snapshot refresh error",
+      "copiedTitle": "Report copied",
+      "copiedText": "“{name}” · snapshot from {time} · {count} IE"
+    },
+    "scan": {
+      "noAdapterTitle": "No adapter selected",
+      "noAdapterText": "Select a Wi-Fi adapter in the top bar.",
+      "doneTitle": "Scan complete",
+      "doneText": "Found {count} {networks} on air.",
+      "errorTitle": "Scan error"
+    },
+    "clear": {
+      "removedTitle": "Removed {count} {networks}",
+      "removedText": "Networks with Offline status (not seen in the last scan) were removed from the list.",
+      "noneTitle": "No inactive networks",
+      "noneText": "All networks in the list were discovered in the last scan."
+    },
+    "snapshot": {
+      "savedTitle": "Spectrum snapshot saved",
+      "savedText": "{file} · {count} {networks}",
+      "saveFailed": "Failed to save the snapshot",
+      "invalidJson": "The file is not valid JSON",
+      "loadedTitle": "Spectrum snapshot loaded",
+      "loadedText": "{file} · {count} {networks}. Auto-scanning paused — Snapshot mode.",
+      "openFailed": "Failed to open the snapshot",
+      "exitedTitle": "Snapshot mode closed",
+      "exitedPaused": "Auto-scanning is paused — press Start or Refresh.",
+      "exitedRunning": "Background scanning resumes automatically.",
+      "bannerText": "Snapshot mode · snapshot from {time} · {count} {networks}{adapter}. Auto-scanning paused.",
+      "bannerExit": "Exit snapshot"
+    },
+    "export": {
+      "doneTitle": "CSV exported",
+      "doneText": "{file} · {count} {networks} (displayed rows)",
+      "failedTitle": "Failed to export CSV"
+    },
+    "copy": {
+      "ssidTitle": "SSID copied",
+      "bssidTitle": "BSSID copied"
+    },
+    "remove": {
+      "connectedTitle": "Cannot remove the current connection",
+      "connectedText": "Disconnect from the network first or select another one.",
+      "doneTitle": "Network removed from the list",
+      "doneText": "{name} · {bssid}. It will appear again if it shows up in the next scan."
+    },
+    "connect": {
+      "flyoutTitle": "System Wi-Fi window opened",
+      "flyoutText": "Windows does not connect to a specific BSSID directly: choose the network in the list and click Connect.",
+      "doneTitle": "Connected",
+      "doneText": "{name} · {bssid}",
+      "failedTitle": "Failed to connect"
+    },
+    "disconnect": {
+      "doneTitle": "Disconnected",
+      "doneText": "The adapter has been disconnected from the current network.",
+      "failedTitle": "Failed to disconnect"
+    },
+    "prefs": {
+      "savedTitle": "Settings saved",
+      "savedText": "Navigation: {nav} · theme: {theme} · networks: every {sec} s",
+      "navCompact": "compact icons",
+      "navTabs": "classic tabs",
+      "themeDark": "dark",
+      "themeLight": "light",
+      "themeSystem": "system"
+    },
+    "ignore": {
+      "doneTitle": "Network ignored",
+      "doneText": "{name} · {bssid} is hidden from the list, counters and charts. Restore it in Preferences → Ignored networks."
+    }
+  },
+  "charts": {
+    "mhz": "MHz",
+    "spectrumEmpty24": "No networks in the 2.4 GHz band",
+    "spectrumEmpty56": "No networks in the 5 / 6 GHz band",
+    "spectrumAria24": "Channel spectrum of the 2.4 GHz band",
+    "spectrumAria56": "Channel spectrum of the 5 and 6 GHz bands",
+    "connected": "connected",
+    "channel": "channel {channel}",
+    "tipHint": "Click — select · double-click — card",
+    "noData": "No data",
+    "timeseriesAria": "Time-series chart",
+    "noHistory": "No measurement history",
+    "signalAria": "Signal dynamics",
+    "spectrumEmpty5": "No networks in the 5 GHz band",
+    "spectrumAria5": "Channel spectrum of the 5 GHz band",
+    "spectrumEmpty6": "No networks in the 6 GHz band",
+    "spectrumAria6": "Channel spectrum of the 6 GHz band",
+    "noise": "Noise {noise} dBm",
+    "tipLevel": "{rssi} dBm · {quality}%"
+  },
+  "mock": {
+    "stats": {
+      "tx_frames": "Frames transmitted by the PHY layer, including retries",
+      "tx_multicast": "Broadcast and multicast frames transmitted",
+      "tx_failed": "Frames that failed to transmit",
+      "tx_retry": "Retransmissions after a missing ACK",
+      "tx_multiple_retry": "Frames transmitted more than once",
+      "tx_max_lifetime": "Frames discarded for exceeding the TX lifetime",
+      "tx_fragments": "Fragments of transmitted frames",
+      "rts_success": "Successful RTS/CTS exchanges",
+      "rts_failure": "Failed RTS requests",
+      "ack_failure": "ACK acknowledgement not received",
+      "rx_frames": "Frames received by the PHY layer",
+      "rx_multicast": "Broadcast and multicast frames received",
+      "rx_promiscuous": "Frames in monitor mode (unavailable in normal mode)",
+      "rx_max_lifetime": "Frames discarded for exceeding the RX lifetime",
+      "rx_duplicate": "Duplicate frames detected",
+      "rx_fragments": "Fragments of received frames",
+      "rx_promiscuous_fragments": "Fragments received in monitor mode",
+      "fcs_error": "Frame checksum (CRC) errors",
+      "mac_tx": "Frames transmitted by the MAC layer",
+      "mac_rx": "Frames received by the MAC layer",
+      "wep_excluded": "Frames excluded due to WEP",
+      "tkip_local_mic": "Local MIC check failures (TKIP)",
+      "tkip_replays": "TKIP replays detected",
+      "tkip_icv": "TKIP integrity (ICV) errors",
+      "ccmp_replays": "CCMP replays detected",
+      "ccmp_decrypt": "CCMP decryption errors",
+      "wep_undecryptable": "Undecrypted WEP frames",
+      "wep_icv": "WEP integrity (ICV) errors",
+      "decrypt_success": "Successfully decrypted frames",
+      "decrypt_failure": "Failed decryption attempts",
+      "handshake_failures": "Failed WPA 4-way handshakes",
+      "tkip_countermeasures": "TKIP countermeasures invoked"
+    },
+    "statNames": {
+      "tx_frames": "Transmitted frames",
+      "tx_multicast": "Multicast transmitted",
+      "tx_failed": "Failed count",
+      "tx_retry": "Retry count",
+      "tx_multiple_retry": "Multiple retry count",
+      "tx_max_lifetime": "Max TX lifetime exceeded",
+      "tx_fragments": "Transmitted fragments",
+      "rts_success": "RTS success count",
+      "rts_failure": "RTS failure count",
+      "ack_failure": "ACK failure count",
+      "rx_frames": "Received frames",
+      "rx_multicast": "Multicast received",
+      "rx_promiscuous": "Promiscuous received",
+      "rx_max_lifetime": "Max RX lifetime exceeded",
+      "rx_duplicate": "Frame duplicate count",
+      "rx_fragments": "Received fragments",
+      "rx_promiscuous_fragments": "Promiscuous received fragments",
+      "fcs_error": "FCS error count",
+      "mac_tx": "Transmitted frames (MAC)",
+      "mac_rx": "Received frames (MAC)",
+      "wep_excluded": "WEP excluded",
+      "tkip_local_mic": "TKIP local MIC failures",
+      "tkip_replays": "TKIP replay errors",
+      "tkip_icv": "TKIP ICV errors",
+      "ccmp_replays": "CCMP replay errors",
+      "ccmp_decrypt": "CCMP decrypt errors",
+      "wep_undecryptable": "WEP undecryptable",
+      "wep_icv": "WEP ICV errors",
+      "decrypt_success": "Decrypt success count",
+      "decrypt_failure": "Decrypt failure count",
+      "handshake_failures": "4-way handshake failures",
+      "tkip_countermeasures": "TKIP countermeasures invoked"
+    }
+  },
+  "about": {
+    "title": "About Wi-Fly",
+    "tagline": "Wi-Fi scanner & analyzer",
+    "license": "GPL-3.0",
+    "licenseTitle": "GNU General Public License v3.0",
+    "description": "A cross-platform Wi-Fi scanner and analyzer: live network discovery, signal and spectrum charts, 802.11 information elements, vendor lookup and regulatory domain plans — natively on Windows, with a browser demo for quick preview.",
+    "version": "Version",
+    "build": "Build",
+    "developer": "Developer",
+    "developerName": "leroyjunkin",
+    "source": "Source code",
+    "sourceLink": "https://github.com/leroyjunkin/wi-fly",
+    "sourceAria": "Open source code on GitHub (opens in a new tab)",
+    "sourceTitle": "https://github.com/leroyjunkin/wi-fly",
+    "footer": "Free and open source under GPL-3.0",
+    "closeAria": "Close About dialog",
+    "closeTitle": "Close (Esc)",
+    "button": "About",
+    "buttonTitle": "About Wi-Fly"
+  }
+}

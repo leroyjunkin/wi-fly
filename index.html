@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru" data-theme="dark" data-motion="on">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/wifly.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#09090b" />
+    <title>Wi-Fly — Wi-Fi анализатор</title>
+    <script>
+      // Apply saved theme + motion preference before first paint to avoid a flash.
+      (function () {
+        var root = document.documentElement;
+        try {
+          var raw =
+            localStorage.getItem("wifly.settings.v1") ||
+            localStorage.getItem("spectra.settings.v1");
+          var saved = raw ? JSON.parse(raw) : null;
+          var theme = saved && saved.theme ? saved.theme : "dark";
+          if (theme === "system") {
+            theme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          }
+          theme = theme === "light" ? "light" : "dark";
+          root.dataset.theme = theme;
+          root.dataset.motion = saved && saved.animations === false ? "off" : "on";
+          if (saved && saved.navStyle === "compact") root.dataset.nav = "compact";
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", theme === "light" ? "#ffffff" : "#09090b");
+        } catch (e) {
+          root.dataset.theme = "dark";
+          root.dataset.motion = "on";
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

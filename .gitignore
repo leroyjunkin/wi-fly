@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Frontend build output
+dist/
+
+# Rust / Tauri build output
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Downloaded database snapshots (auto-fetched at build time or first launch)
+oui.txt
+regdb.txt
+src-tauri/oui.txt
+src-tauri/regdb.txt
+*.gz
+
+# Local scripts, backups and logs
+*.mjs
+*.bak
+*.log
+
+# Environment and OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
