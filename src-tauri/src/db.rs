@@ -53,7 +53,7 @@ where
     let response = ureq::get(url)
         .set(
             "User-Agent",
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Wi-Fly/1.0.0",
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Wi-Fly/1.0.1",
         )
         .set("Accept", "text/plain, */*")
         .timeout(std::time::Duration::from_secs(60))
