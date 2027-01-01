@@ -5,7 +5,7 @@
 ![Rust](https://img.shields.io/badge/rust-1.85%2B-C1272D?logo=rust&logoColor=white)
 [![Platforms](https://img.shields.io/badge/Platform-Windows-blue?logo=microsoft)](#)
 
-**Wi-Fly** is a fast, lightweight Wi-Fi scanner and spectrum analyzer built with **Rust**, **Tauri v2**, and **React**. It monitors nearby networks in real time, draws clean channel graphs across 2.4, 5, and 6 GHz, and lets you inspect raw 802.11 frames down to individual bits.
+**Wi-Fly** is a fast, lightweight Wi-Fi scanner & analyzer built with **Rust**, **Tauri v2**, and **React**. It monitors nearby networks in real time, draws clean channel graphs across 2.4, 5, and 6 GHz, and lets you inspect raw 802.11 frames down to individual bits.
 
 ## Screenshots
 
