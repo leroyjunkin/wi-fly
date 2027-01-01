@@ -6,6 +6,7 @@ import {
   bandLabel,
   displaySsid,
   downloadText,
+  formatBssType,
   formatDateTime,
   formatRate,
   qualityWord,
@@ -49,7 +50,6 @@ export function buildCsv(networks: NetworkInfo[]): string {
     t('report.csv.channelUtilization'),
     t('report.csv.availableCapacity'),
     t('report.csv.country'),
-    t('report.csv.inRegDomain'),
     t('report.csv.bssType'),
     t('report.csv.features'),
     t('report.csv.firstSeen'),
@@ -87,8 +87,7 @@ export function buildCsv(networks: NetworkInfo[]): string {
         net.channelUtilization ?? '',
         net.availableCapacity ?? '',
         net.country ?? '',
-        net.inRegDomain ? t('common.yes') : t('common.no'),
-        localizeBackendValue(net.bssType),
+        formatBssType(net.bssType),
         net.features.join('; '),
         net.firstSeenAt ? formatDateTime(net.firstSeenAt) : '',
         net.lastSeenAt ? formatDateTime(net.lastSeenAt) : '',
@@ -185,13 +184,8 @@ export function buildNetworkReport(detail: DetailState, connected: boolean): str
     t('report.network.standard'),
     `${net.generation} (${net.standard}, ${net.phyType})`,
   );
-  row(t('report.network.bssType'), localizeBackendValue(net.bssType));
-  row(
-    t('report.network.country'),
-    net.country
-      ? `${net.country}${net.inRegDomain ? ` · ${t('report.network.inRegDomain')}` : ''}`
-      : '—',
-  );
+  row(t('report.network.bssType'), formatBssType(net.bssType));
+  row(t('report.network.country'), net.country || '—');
   row(
     t('report.network.beaconInterval'),
     t('report.network.beaconValue', {

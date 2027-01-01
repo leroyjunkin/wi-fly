@@ -29,6 +29,7 @@ import {
   clamp,
   cx,
   displaySsid,
+  formatBssType,
   formatDateTime,
   formatRate,
   formatRateShort,
@@ -499,7 +500,7 @@ const NetworkRow = memo(function NetworkRow({
   }
   const supportedText = supportedParts.join(' · ');
   const supportedTitle = supportedParts.join('\n') || undefined;
-  const typeText = localizeBackendValue(net.bssType);
+  const typeText = formatBssType(net.bssType);
   const modeText = `${net.generation} · ${net.standard} · ${net.phyType}`;
   const cipherText = (net.cipherSuites ?? []).join(', ');
   const akmText = (net.akmSuites ?? []).join(', ');
@@ -509,9 +510,7 @@ const NetworkRow = memo(function NetworkRow({
         enterprise: net.enterprise ? t('details.titles.enterpriseSuffix') : '',
       })
     : undefined;
-  const countryText = net.country
-    ? `${net.country}${net.inRegDomain ? ` · ${t('details.country.inRegDomain')}` : ''}`
-    : '';
+  const countryText = net.country ?? '';
   const dash = <span className="dash">—</span>;
 
   const renderCell = (key: ColumnKey) => {

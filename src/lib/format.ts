@@ -274,6 +274,26 @@ export function formatRssi(rssi: number): string {
   return t('format.rssi', { rssi });
 }
 
+/** Localises the canonical BSS type key coming from the backend (and legacy labels). */
+export function formatBssType(value: string | null | undefined): string {
+  if (!value) return '';
+  switch (value.trim().toLowerCase()) {
+    case 'infrastructure':
+    case 'инфраструктура':
+      return t('data.backend.infrastructure');
+    case 'independent':
+    case 'ad-hoc':
+    case 'ad-hoc network':
+    case 'ad-hoc сеть':
+      return t('data.backend.independent');
+    case 'unknown':
+    case 'неизвестно':
+      return t('data.backend.unknown');
+    default:
+      return value;
+  }
+}
+
 export function formatRate(mbps: number | null | undefined, digits = 0): string {
   if (mbps == null || !Number.isFinite(mbps) || mbps <= 0) return '—';
   const value = digits > 0 && mbps < 1000 ? mbps.toFixed(digits) : Math.round(mbps).toString();

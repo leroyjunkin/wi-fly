@@ -123,6 +123,7 @@
       "authenticating": "Authenticating",
       "unknown": "Unknown",
       "infrastructure": "Infrastructure",
+      "independent": "Ad-Hoc (IBSS)",
       "wifiAdapter": "Wi-Fi adapter"
     },
     "securityLabels": {
@@ -411,7 +412,6 @@
       "channelUtilization": "Channel utilization (%)",
       "availableCapacity": "Available capacity",
       "country": "Country",
-      "inRegDomain": "In regulatory domain",
       "bssType": "BSS type",
       "features": "Features",
       "firstSeen": "First seen",
@@ -447,7 +447,6 @@
       "standard": "Standard",
       "bssType": "BSS type",
       "country": "Country",
-      "inRegDomain": "in reg. domain",
       "beaconInterval": "Beacon interval",
       "beaconValue": "{tu} TU / {ms} ms",
       "maxRate": "Max rate",
@@ -783,9 +782,6 @@
     "wps": {
       "enabled": "Enabled",
       "disabled": "Disabled"
-    },
-    "country": {
-      "inRegDomain": "in reg. domain"
     },
     "achievable": {
       "value": "{rate} · {mcs}{streams}x{streams} · SNR {snr} dB",
@@ -1444,6 +1440,8 @@
     "build": "Build",
     "developer": "Developer",
     "developerName": "leroyjunkin",
+    "developerAria": "Open developer profile on GitHub (opens in a new tab)",
+    "developerTitle": "https://github.com/leroyjunkin",
     "source": "Source code",
     "sourceLink": "https://github.com/leroyjunkin/wi-fly",
     "sourceAria": "Open source code on GitHub (opens in a new tab)",

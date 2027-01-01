@@ -812,10 +812,10 @@ pub fn connection_blocking(adapter_id: &str) -> Result<ConnectionInfo, String> {
         cipher_algorithm: Some(cipher_algorithm),
         security_enabled: attrs.wlanSecurityAttributes.bSecurityEnabled.as_bool(),
         one_x_enabled: attrs.wlanSecurityAttributes.bOneXEnabled.as_bool(),
-        bss_type: Some(if assoc.dot11BssType.0 == 1 {
-            "Инфраструктура".to_string()
-        } else {
-            "Ad-hoc".to_string()
+        bss_type: Some(match assoc.dot11BssType.0 {
+            1 => "infrastructure".to_string(),
+            2 => "independent".to_string(),
+            _ => "unknown".to_string(),
         }),
         network,
         timestamp_ms: now_ms(),

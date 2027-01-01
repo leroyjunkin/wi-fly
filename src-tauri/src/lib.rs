@@ -464,6 +464,7 @@ pub fn run() {
         // the runtime fs scope access to the file the user picked.
         .plugin(tauri_plugin_fs::init())
         .plugin(tauri_plugin_dialog::init())
+        .plugin(tauri_plugin_opener::init())
         .setup(|app| {
             // Обновлённые базы из app_data_dir() приоритетнее встроенных;
             // при отсутствии/повреждении кэша используются встроенные .gz.

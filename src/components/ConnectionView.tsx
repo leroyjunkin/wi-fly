@@ -16,6 +16,7 @@ import type { AdapterInfo, ConnectionInfo, ConnectionSample, NetworkInfo } from 
 import {
   clamp,
   cx,
+  formatBssType,
   formatClock,
   formatRate,
   isValidRssi,
@@ -324,7 +325,7 @@ export function ConnectionView({
                   />
                   <PropRow
                     label={t('connection.table.bssType')}
-                    value={connected ? localizeBackendValue(conn.bssType) : null}
+                    value={connected ? formatBssType(conn.bssType) : null}
                   />
                   <PropRow
                     label={t('connection.table.phyType')}

@@ -286,15 +286,30 @@ fn ssid_node(data: &[u8]) -> Vec<IeTreeNode> {
     ]
 }
 
+fn rate_label(rate: f32) -> String {
+    if rate.fract() == 0.0 {
+        format!("{}", rate as u32)
+    } else {
+        format!("{rate:.1}")
+    }
+}
+
 fn rates_node(data: &[u8]) -> Vec<IeTreeNode> {
-    let mut out = Vec::new();
-    for (idx, &b) in data.iter().enumerate() {
+    let mut entries: Vec<(usize, u8, f32)> = data
+        .iter()
+        .enumerate()
+        .map(|(idx, &b)| (idx, b, (b & 0x7f) as f32 * 0.5))
+        .collect();
+    entries.sort_by(|a, b| a.2.total_cmp(&b.2));
+
+    let mut out = Vec::with_capacity(entries.len());
+    for (idx, b, rate) in entries {
         let basic = b & 0x80 != 0;
-        let rate = (b & 0x7f) as f64 * 0.5;
+        let rate_text = rate_label(rate);
         out.push(node_at(
             idx,
             1,
-            format!("Supported Rate: {rate:.1} Mbps"),
+            format!("Supported Rate: {rate_text} Mbps"),
             Some(format!("{b:02x}")),
             vec![
                 mask_leaf(
@@ -311,7 +326,7 @@ fn rates_node(data: &[u8]) -> Vec<IeTreeNode> {
                     idx,
                     0,
                     6,
-                    format!("Rate: {} × 500 kbps = {rate:.1} Mbps", b & 0x7f),
+                    format!("Rate: {} × 500 kbps = {rate_text} Mbps", b & 0x7f),
                 ),
             ],
         ));

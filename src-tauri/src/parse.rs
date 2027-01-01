@@ -1795,12 +1795,10 @@ pub fn build_network(
         bssid: bssid.to_string(),
         ssid,
         hidden,
-        bss_type: if bss_type_code == 1 {
-            "Инфраструктура".to_string()
-        } else if bss_type_code == 2 {
-            "Ad-hoc".to_string()
-        } else {
-            "Неизвестно".to_string()
+        bss_type: match bss_type_code {
+            1 => "infrastructure".to_string(),
+            2 => "independent".to_string(),
+            _ => "unknown".to_string(),
         },
         vendor,
         rssi,

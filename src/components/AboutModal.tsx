@@ -1,5 +1,12 @@
-import { useEffect, useRef, useState, type SyntheticEvent } from 'react';
+import {
+  useEffect,
+  useRef,
+  useState,
+  type MouseEvent as ReactMouseEvent,
+  type SyntheticEvent,
+} from 'react';
 import { getVersion } from '@tauri-apps/api/app';
+import { openUrl } from '@tauri-apps/plugin-opener';
 import {
   Code2,
   ExternalLink,
@@ -14,6 +21,7 @@ import { useEnterOpen } from '../hooks/useEnterOpen';
 import { useI18n } from '../hooks/useI18n';
 
 const SOURCE_URL = 'https://github.com/leroyjunkin/wi-fly';
+const DEVELOPER_URL = 'https://github.com/leroyjunkin';
 
 const BUILD_COMMIT =
   typeof __BUILD_COMMIT__ === 'string' && __BUILD_COMMIT__.trim()
@@ -139,6 +147,22 @@ export function AboutModal({ onClose }: AboutModalProps) {
 
   const stopBackdrop = (event: SyntheticEvent) => event.stopPropagation();
 
+  const openExternal = async (
+    event: ReactMouseEvent<HTMLAnchorElement>,
+    url: string,
+  ) => {
+    event.preventDefault();
+    if (IS_TAURI) {
+      try {
+        await openUrl(url);
+        return;
+      } catch {
+        /* fall back to the browser below */
+      }
+    }
+    window.open(url, '_blank', 'noopener,noreferrer');
+  };
+
   return (
     <div className={cx('about-layer', enterOpen && 'is-open')}>
       <div className="about-backdrop" onClick={onClose} aria-hidden="true" />
@@ -199,7 +223,20 @@ export function AboutModal({ onClose }: AboutModalProps) {
                 <User size={13} aria-hidden="true" />
                 <span>{t('about.developer')}</span>
               </dt>
-              <dd>{t('about.developerName')}</dd>
+              <dd>
+                <a
+                  className="about-link"
+                  href={DEVELOPER_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={(event) => void openExternal(event, DEVELOPER_URL)}
+                  aria-label={t('about.developerAria')}
+                  title={t('about.developerTitle')}
+                >
+                  <span>{t('about.developerName')}</span>
+                  <ExternalLink size={12} aria-hidden="true" />
+                </a>
+              </dd>
             </div>
             <div className="about-row">
               <dt>
@@ -212,6 +249,7 @@ export function AboutModal({ onClose }: AboutModalProps) {
                   href={SOURCE_URL}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={(event) => void openExternal(event, SOURCE_URL)}
                   aria-label={t('about.sourceAria')}
                   title={t('about.sourceTitle')}
                 >

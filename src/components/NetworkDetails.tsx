@@ -24,6 +24,7 @@ import {
   copyText,
   cx,
   displaySsid,
+  formatBssType,
   formatRate,
   qualityColor,
   qualityHex,
@@ -32,7 +33,7 @@ import {
 import { formatIeTree } from '../lib/report';
 import { TimeSeriesCanvas, type ChartTheme, type TimeSeries } from './charts-canvas';
 import { useI18n } from '../hooks/useI18n';
-import { localizeBackendValue, t } from '../lib/i18n';
+import { t } from '../lib/i18n';
 import { achievableRateMbps, type AchievableRate } from '../lib/achievable';
 
 export { achievableRateMbps };
@@ -276,7 +277,7 @@ export function NetworkDetails({
 
           <dl className="nd-col">
             <Field label={t('details.fields.quality')} value={`${net.quality}%`} mono />
-            <Field label={t('details.fields.type')} value={localizeBackendValue(net.bssType)} />
+            <Field label={t('details.fields.type')} value={formatBssType(net.bssType)} />
             <Field
               label={t('details.fields.mode')}
               value={`${net.generation} · ${net.standard} · ${net.phyType}`}
@@ -390,11 +391,7 @@ export function NetworkDetails({
             />
             <Field
               label={t('details.fields.country')}
-              value={
-                net.country
-                  ? `${net.country}${net.inRegDomain ? ` · ${t('details.country.inRegDomain')}` : ''}`
-                  : null
-              }
+              value={net.country || null}
               mono
             />
           </dl>
@@ -707,20 +704,27 @@ function collectAncestorPaths(path: string): string[] {
 function ieNodeSummary(node: IeTreeNode): string {
   const kids = node.children;
   if (kids.length === 0) return '';
-  const rates: string[] = [];
+
+  const isRatesNode =
+    /\[Tag (?:1|50)\b/.test(node.label) || /supported rates/i.test(node.label);
+  const rates: number[] = [];
   let allRates = true;
   for (const kid of kids) {
-    const m = /^Supported Rate:\s*([\d.]+)\s*Mbps/.exec(kid.label);
-    if (m) rates.push(m[1]);
-    else {
+    const raw = kid.label.trim();
+    if (/^(?:Tag Number|Element ID|Extension ID|Length):/i.test(raw)) continue;
+    const m = /^Supported Rate:\s*([\d.]+)\s*Mbps/.exec(raw);
+    if (m) {
+      const value = Number(m[1]);
+      if (Number.isFinite(value)) rates.push(value);
+    } else {
       allRates = false;
-      break;
     }
   }
-  if (allRates && rates.length > 0) {
-    const shown = rates.slice(0, 6).join(', ');
-    return `${shown}${rates.length > 6 ? `… (${rates.length})` : ''} Mbps`;
+  if ((isRatesNode || allRates) && rates.length > 0) {
+    rates.sort((a, b) => a - b);
+    return `${rates.map((rate) => String(rate)).join(', ')} Mbps`;
   }
+
   const parts: string[] = [];
   for (const kid of kids) {
     const raw = kid.label.trim();

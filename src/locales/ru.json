@@ -125,6 +125,7 @@
       "authenticating": "Авторизация",
       "unknown": "Неизвестно",
       "infrastructure": "Инфраструктура",
+      "independent": "Независимая (IBSS)",
       "wifiAdapter": "Wi-Fi адаптер"
     },
     "securityLabels": {
@@ -413,7 +414,6 @@
       "channelUtilization": "Загрузка канала (%)",
       "availableCapacity": "Доступная ёмкость",
       "country": "Страна",
-      "inRegDomain": "В рег. домене",
       "bssType": "Тип BSS",
       "features": "Возможности",
       "firstSeen": "Впервые замечена",
@@ -449,7 +449,6 @@
       "standard": "Стандарт",
       "bssType": "BSS тип",
       "country": "Страна",
-      "inRegDomain": "в рег. домене",
       "beaconInterval": "Beacon interval",
       "beaconValue": "{tu} TU / {ms} мс",
       "maxRate": "Макс. скорость",
@@ -785,9 +784,6 @@
     "wps": {
       "enabled": "Enabled",
       "disabled": "Disabled"
-    },
-    "country": {
-      "inRegDomain": "в рег. домене"
     },
     "achievable": {
       "value": "{rate} · {mcs}{streams}x{streams} · SNR {snr} dB",
@@ -1454,6 +1450,8 @@
     "build": "Сборка",
     "developer": "Разработчик",
     "developerName": "leroyjunkin",
+    "developerAria": "Открыть профиль разработчика на GitHub (в новой вкладке)",
+    "developerTitle": "https://github.com/leroyjunkin",
     "source": "Исходный код",
     "sourceLink": "https://github.com/leroyjunkin/wi-fly",
     "sourceAria": "Открыть исходный код на GitHub (в новой вкладке)",
